@@ -1,1 +1,624 @@
-test
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PaperCraft | Premium Stationery & School Supplies Store</title>
+  <meta name="description" content="Shop premium stationery, school supplies, art materials, writing essentials, notebooks, and office supplies. Bulk discounts available for schools and businesses.">
+  <meta name="keywords" content="stationery store, school supplies, pens, notebooks, art craft, office supplies, backpacks, bulk school orders">
+  <meta name="author" content="PaperCraft">
+
+  <!-- Favicon -->
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/2541/2541991.png" type="image/png">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/dark.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+
+  <!-- Early Theme script to avoid flash -->
+  <script src="assets/js/theme-toggle.js"></script>
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar text-center">
+    <div class="container d-flex justify-content-between align-items-center">
+      <span class="d-none d-md-inline"><i class="fas fa-graduation-cap me-2"></i> <strong>Back to School Mega Sale!</strong> Save up to 40% on Grade Supply Bundles.</span>
+      <span class="mx-auto mx-md-0">?? Free Express Shipping on orders over $49! <a href="back-to-school.html">Shop Bundles &rarr;</a></span>
+      <div class="d-none d-lg-flex align-items-center gap-3">
+        <a href="bulk-orders.html" class="text-white text-decoration-none"><i class="fas fa-building me-1"></i> B2B Wholesale</a>
+        <a href="order-tracking.html" class="text-white text-decoration-none"><i class="fas fa-truck me-1"></i> Track Order</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="navbar-custom">
+    <div class="container d-flex justify-content-between align-items-center">
+      <!-- Brand Logo -->
+      <a href="index.html" class="brand-logo">
+        <i class="fas fa-pen-nib"></i>
+        <span>PaperCraft</span>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="d-none d-lg-flex align-items-center gap-1">
+        <div class="nav-dropdown">
+          <a href="index.html" class="nav-link-custom active">
+            Home <i class="fas fa-chevron-down ms-1" style="font-size: 0.75rem;"></i>
+          </a>
+          <ul class="nav-dropdown-menu">
+            <li><a href="index.html" class="nav-dropdown-item"><i class="fas fa-store text-primary"></i> Home 1 (Retail)</a></li>
+            <li><a href="home-2.html" class="nav-dropdown-item"><i class="fas fa-building text-teal"></i> Home 2 (B2B & Office)</a></li>
+          </ul>
+        </div>
+        <a href="shop.html" class="nav-link-custom">Shop</a>
+        <a href="office-supplies.html" class="nav-link-custom">Office</a>
+        <a href="back-to-school.html" class="nav-link-custom" class="nav-link-custom">Back to School</a>
+        <a href="bulk-orders.html" class="nav-link-custom">Bulk Orders</a>
+        <a href="blog.html" class="nav-link-custom">Blog</a>
+        <a href="contact.html" class="nav-link-custom">Contact</a>
+      </nav>
+
+      <!-- Header Action Icons -->
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle-btn" aria-label="Toggle Dark/Light Mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="icon-btn rtl-toggle-btn" aria-label="Toggle RTL Layout" title="Toggle RTL / LTR Layout" style="font-weight: 700; font-size: 0.75rem; font-family: var(--font-heading);">RTL</button>
+        <a href="compare.html" class="icon-btn d-none d-sm-inline-flex" title="Product Comparison">
+          <i class="fas fa-columns"></i>
+        </a>
+        <a href="wishlist.html" class="icon-btn" title="Saved Items">
+          <i class="far fa-heart"></i>
+          <span class="badge-count wishlist-badge-count">5</span>
+        </a>
+        <a href="cart.html" class="icon-btn" title="Shopping Cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="badge-count cart-badge-count">3</span>
+        </a>
+        <a href="signup.html" class="icon-btn" title="Sign Up / Register">
+          <i class="fas fa-user-plus"></i>
+        </a>
+        <button class="icon-btn mobile-menu-toggle d-lg-none" aria-label="Open Mobile Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Offcanvas Navigation Drawer -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <a href="index.html" class="brand-logo" style="font-size: 1.3rem;">
+        <i class="fas fa-pen-nib"></i> PaperCraft
+      </a>
+      <button class="icon-btn" id="drawerClose"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="mb-4">
+      <form action="shop.html" method="GET">
+        <div class="input-group">
+          <input type="text" class="form-control" placeholder="Search stationery..." style="border-radius: 8px 0 0 8px;">
+          <button class="btn btn-custom-primary" type="submit" style="border-radius: 0 8px 8px 0;"><i class="fas fa-search"></i></button>
+        </div>
+      </form>
+    </div>
+    <ul class="list-unstyled d-flex flex-column gap-2">
+      <li class="px-2 py-1 bg-light rounded-3">
+        <small class="text-muted fw-bold d-block mb-1 text-uppercase" style="font-size: 0.75rem;">Home Pages</small>
+        <a href="index.html" class="nav-link-custom py-1"><i class="fas fa-store me-2 text-primary"></i> Home 1 (Retail)</a>
+        <a href="home-2.html" class="nav-link-custom py-1"><i class="fas fa-building me-2 text-teal"></i> Home 2 (B2B & Office)</a>
+      </li>
+      <li><a href="shop.html" class="nav-link-custom fw-semibold">All Shop</a></li>
+      <li><a href="office-supplies.html" class="nav-link-custom fw-semibold">Office Stationery</a></li>
+      <li><a href="school-bags.html" class="nav-link-custom fw-semibold">Backpacks & Bags</a></li>
+      <li><a href="classroom-supplies.html" class="nav-link-custom fw-semibold">Classroom Supplies</a></li>
+      <li><a href="back-to-school.html" class="nav-link-custom fw-semibold">Back to School Kits</a></li>
+      <li><a href="bundle-deals.html" class="nav-link-custom fw-semibold">Bundle Deals & Calculator</a></li>
+      <li><a href="bulk-orders.html" class="nav-link-custom fw-semibold">Bulk & Wholesale Quotes</a></li>
+      <li><a href="brands.html" class="nav-link-custom fw-semibold">Featured Brands</a></li>
+      <li><a href="about.html" class="nav-link-custom fw-semibold">About Us</a></li>
+      <li><a href="blog.html" class="nav-link-custom fw-semibold">Blog & Study Guides</a></li>
+      <li><a href="faq.html" class="nav-link-custom fw-semibold">Store FAQ</a></li>
+      <li><a href="contact.html" class="nav-link-custom fw-semibold">Contact Store</a></li>
+    </ul>
+    <div class="mt-4 pt-3 border-top d-flex gap-2">
+      <a href="login.html" class="btn-custom-outline w-50 text-center">Login</a>
+      <a href="signup.html" class="btn-custom-primary w-50 text-center">Sign Up</a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="py-5" style="background: linear-gradient(135deg, rgba(37, 99, 235, 0.05) 0%, rgba(20, 184, 166, 0.08) 100%);">
+    <div class="container py-4">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 reveal-fade-up">
+          <span class="section-tag"><i class="fas fa-magic me-1"></i> 2026 Academic & Creative Collection</span>
+          <h1 class="display-4 fw-bold mb-3" style="font-family: var(--font-heading);">
+            Fuel Your Learning & <span style="color: var(--primary);">Creativity</span> with Premium Supplies.
+          </h1>
+          <p class="lead text-secondary mb-4">
+            Discover curated writing tools, durable school bags, ergonomic office accessories, and professional artist materials crafted for students, educators, and creators.
+          </p>
+          <div class="d-flex flex-wrap gap-3 mb-4">
+            <a href="shop.html" class="btn-custom-primary btn-lg">
+              <i class="fas fa-shopping-bag me-1"></i> Explore Shop
+            </a>
+            <a href="back-to-school.html" class="btn-custom-secondary btn-lg">
+              <i class="fas fa-graduation-cap me-1"></i> Back-to-School Bundles
+            </a>
+          </div>
+          <!-- Hero Quick Stats -->
+          <div class="row g-3 pt-3 border-top border-secondary border-opacity-25">
+            <div class="col-4">
+              <h3 class="fw-bold mb-0 text-primary"><span class="stat-counter" data-target="1500">1500</span>+</h3>
+              <p class="small text-secondary mb-0">Stationery Products</p>
+            </div>
+            <div class="col-4">
+              <h3 class="fw-bold mb-0 text-secondary"><span class="stat-counter" data-target="98">98</span>%</h3>
+              <p class="small text-secondary mb-0">Satisfied Schools</p>
+            </div>
+            <div class="col-4">
+              <h3 class="fw-bold mb-0 text-warning"><span class="stat-counter" data-target="24">24</span>h</h3>
+              <p class="small text-secondary mb-0">Fast Dispatch</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6 reveal-fade-up position-relative">
+          <div class="position-relative">
+            <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=900&auto=format&fit=crop" 
+                 alt="Stationery Supplies Desk" 
+                 class="img-fluid rounded-4 shadow-lg hover-lift w-100" 
+                 style="height: 480px; object-fit: cover;">
+            
+            <!-- Glassmorphic Overlay Card -->
+            <div class="glass-card position-absolute bottom-0 start-0 m-4 p-3 d-none d-sm-block animate-float" style="max-width: 280px;">
+              <div class="d-flex align-items-center gap-3">
+                <div class="rounded-circle bg-warning text-dark d-flex align-items-center justify-content-center" style="width: 48px; height: 48px; font-size: 1.4rem;">
+                  <i class="fas fa-percentage"></i>
+                </div>
+                <div>
+                  <h6 class="fw-bold mb-0">Grade 1-12 Supply Kits</h6>
+                  <small class="text-secondary">Save 35% on All-in-One Sets</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Categories Grid -->
+  <section class="py-5">
+    <div class="container py-4">
+      <div class="text-center mb-5 reveal-fade-up">
+        <span class="section-tag">Explore Collections</span>
+        <h2 class="section-heading">Browse by Supply Category</h2>
+        <p class="text-secondary mx-auto" style="max-width: 600px;">Organized tools designed to elevate your workspace, classroom productivity, and creative studio.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Category 1 -->
+        <div class="col-6 col-md-4 col-lg-2 reveal-fade-up">
+          <a href="writing-supplies.html" class="category-card d-block text-decoration-none">
+            <div class="category-icon"><i class="fas fa-pen-fancy"></i></div>
+            <h4 class="h6 fw-bold mb-1">Writing Tools</h4>
+            <p class="small text-secondary mb-0">240+ Items</p>
+          </a>
+        </div>
+        <!-- Category 2 -->
+        <div class="col-6 col-md-4 col-lg-2 reveal-fade-up">
+          <a href="notebooks.html" class="category-card d-block text-decoration-none">
+            <div class="category-icon"><i class="fas fa-book-open"></i></div>
+            <h4 class="h6 fw-bold mb-1">Notebooks</h4>
+            <p class="small text-secondary mb-0">180+ Items</p>
+          </a>
+        </div>
+        <!-- Category 3 -->
+        <div class="col-6 col-md-4 col-lg-2 reveal-fade-up">
+          <a href="art-craft.html" class="category-card d-block text-decoration-none">
+            <div class="category-icon"><i class="fas fa-palette"></i></div>
+            <h4 class="h6 fw-bold mb-1">Art & Craft</h4>
+            <p class="small text-secondary mb-0">310+ Items</p>
+          </a>
+        </div>
+        <!-- Category 4 -->
+        <div class="col-6 col-md-4 col-lg-2 reveal-fade-up">
+          <a href="office-supplies.html" class="category-card d-block text-decoration-none">
+            <div class="category-icon"><i class="fas fa-paperclip"></i></div>
+            <h4 class="h6 fw-bold mb-1">Office Desk</h4>
+            <p class="small text-secondary mb-0">420+ Items</p>
+          </a>
+        </div>
+        <!-- Category 5 -->
+        <div class="col-6 col-md-4 col-lg-2 reveal-fade-up">
+          <a href="school-bags.html" class="category-card d-block text-decoration-none">
+            <div class="category-icon"><i class="fas fa-briefcase"></i></div>
+            <h4 class="h6 fw-bold mb-1">School Bags</h4>
+            <p class="small text-secondary mb-0">95+ Items</p>
+          </a>
+        </div>
+        <!-- Category 6 -->
+        <div class="col-6 col-md-4 col-lg-2 reveal-fade-up">
+          <a href="classroom-supplies.html" class="category-card d-block text-decoration-none">
+            <div class="category-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+            <h4 class="h6 fw-bold mb-1">Classroom</h4>
+            <p class="small text-secondary mb-0">150+ Items</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products Catalog Grid -->
+  <section class="py-5" style="background-color: var(--surface-alt);">
+    <div class="container py-4">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4 reveal-fade-up">
+        <div>
+          <span class="section-tag">Featured Products</span>
+          <h2 class="section-heading mb-0">Top-Rated Academic & Office Supplies</h2>
+        </div>
+        <div class="mt-3 mt-md-0">
+          <a href="shop.html" class="btn-custom-outline">View Full Catalog &rarr;</a>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <!-- Product 1 -->
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="product-thumb">
+              <span class="badge-tag bestseller">Best Seller</span>
+              <img src="https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?q=80&w=600&auto=format&fit=crop" alt="Fine Point Gel Pens Set">
+              <div class="quick-actions">
+                <button class="icon-btn add-to-wishlist-btn" data-title="Fine Point Gel Pens 12-Pack"><i class="far fa-heart"></i></button>
+                <button class="icon-btn quick-view-btn" data-title="Fine Point Gel Pens 12-Pack" data-price="$14.99" data-img="https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?q=80&w=600&auto=format&fit=crop"><i class="fas fa-eye"></i></button>
+              </div>
+            </div>
+            <div class="product-category">Writing Essentials</div>
+            <h3 class="product-title"><a href="product-details.html">Executive Fine Point Gel Pens 12-Pack (Assorted Ink)</a></h3>
+            <div class="rating-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              <span>(128)</span>
+            </div>
+            <div class="product-price-row">
+              <div>
+                <span class="product-price">$14.99</span>
+                <span class="old-price">$19.99</span>
+              </div>
+              <button class="btn-custom-primary add-to-cart-btn" data-title="Fine Point Gel Pens 12-Pack" style="padding: 8px 14px; font-size: 0.85rem;">
+                <i class="fas fa-cart-plus"></i> Add
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="product-thumb">
+              <span class="badge-tag sale">-25% OFF</span>
+              <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?q=80&w=600&auto=format&fit=crop" alt="Hardcover Bullet Journal">
+              <div class="quick-actions">
+                <button class="icon-btn add-to-wishlist-btn" data-title="A5 Dotted Grid Journal"><i class="far fa-heart"></i></button>
+                <button class="icon-btn quick-view-btn" data-title="A5 Dotted Grid Journal" data-price="$18.50" data-img="https://images.unsplash.com/photo-1544816155-12df9643f363?q=80&w=600&auto=format&fit=crop"><i class="fas fa-eye"></i></button>
+              </div>
+            </div>
+            <div class="product-category">Notebooks & Journals</div>
+            <h3 class="product-title"><a href="product-details.html">Classic A5 Hardcover Dotted Journal (120gsm Paper)</a></h3>
+            <div class="rating-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <span>(94)</span>
+            </div>
+            <div class="product-price-row">
+              <div>
+                <span class="product-price">$18.50</span>
+                <span class="old-price">$24.00</span>
+              </div>
+              <button class="btn-custom-primary add-to-cart-btn" data-title="A5 Dotted Grid Journal" style="padding: 8px 14px; font-size: 0.85rem;">
+                <i class="fas fa-cart-plus"></i> Add
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="product-thumb">
+              <span class="badge-tag new">New</span>
+              <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?q=80&w=600&auto=format&fit=crop" alt="Ergonomic School Backpack">
+              <div class="quick-actions">
+                <button class="icon-btn add-to-wishlist-btn" data-title="Waterproof Student Backpack"><i class="far fa-heart"></i></button>
+                <button class="icon-btn quick-view-btn" data-title="Waterproof Student Backpack" data-price="$42.00" data-img="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?q=80&w=600&auto=format&fit=crop"><i class="fas fa-eye"></i></button>
+              </div>
+            </div>
+            <div class="product-category">School Bags</div>
+            <h3 class="product-title"><a href="product-details.html">Ergonomic Waterproof Student Backpack with Laptop Sleeve</a></h3>
+            <div class="rating-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+              <span>(67)</span>
+            </div>
+            <div class="product-price-row">
+              <div>
+                <span class="product-price">$42.00</span>
+              </div>
+              <button class="btn-custom-primary add-to-cart-btn" data-title="Waterproof Student Backpack" style="padding: 8px 14px; font-size: 0.85rem;">
+                <i class="fas fa-cart-plus"></i> Add
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="product-thumb">
+              <span class="badge-tag bestseller">Top Choice</span>
+              <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=600&auto=format&fit=crop" alt="Acrylic Paint Set">
+              <div class="quick-actions">
+                <button class="icon-btn add-to-wishlist-btn" data-title="Studio Acrylic Paint 24-Color Kit"><i class="far fa-heart"></i></button>
+                <button class="icon-btn quick-view-btn" data-title="Studio Acrylic Paint 24-Color Kit" data-price="$29.99" data-img="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=600&auto=format&fit=crop"><i class="fas fa-eye"></i></button>
+              </div>
+            </div>
+            <div class="product-category">Art & Craft</div>
+            <h3 class="product-title"><a href="product-details.html">Professional Acrylic Paint Set 24 Colors + Brushes</a></h3>
+            <div class="rating-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <span>(210)</span>
+            </div>
+            <div class="product-price-row">
+              <div>
+                <span class="product-price">$29.99</span>
+                <span class="old-price">$36.00</span>
+              </div>
+              <button class="btn-custom-primary add-to-cart-btn" data-title="Studio Acrylic Paint 24-Color Kit" style="padding: 8px 14px; font-size: 0.85rem;">
+                <i class="fas fa-cart-plus"></i> Add
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Glassmorphic Back to School Promotional Campaign Banner -->
+  <section class="py-5">
+    <div class="container py-3">
+      <div class="glass-banner p-4 p-lg-5 text-white position-relative overflow-hidden" 
+           style="background: linear-gradient(135deg, rgba(37,99,235,0.9) 0%, rgba(20,184,166,0.85) 100%), url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=1200&auto=format&fit=crop') center/cover;">
+        <div class="row align-items-center">
+          <div class="col-lg-7 mb-4 mb-lg-0">
+            <span class="badge bg-warning text-dark mb-2 px-3 py-2 fw-bold text-uppercase" style="letter-spacing: 1px;">Limited Time Offer</span>
+            <h2 class="display-5 fw-bold text-white mb-3">Complete Back-to-School Grade Bundles</h2>
+            <p class="lead mb-4 text-light">Get curated supply packs for Elementary, Middle School, High School, and College students with instant 30% savings!</p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="bundle-deals.html" class="btn-accent btn-lg"><i class="fas fa-calculator me-2"></i> Build Supply Bundle</a>
+              <a href="back-to-school.html" class="btn btn-outline-light btn-lg fw-semibold" style="border-radius: 12px;">Explore Grade Kits</a>
+            </div>
+          </div>
+          <div class="col-lg-5 text-center">
+            <div class="p-4 rounded-4 bg-white text-dark shadow-lg d-inline-block text-start w-100" style="max-width: 360px;">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="badge bg-danger text-white">Deal of the Day</span>
+                <small class="text-muted"><i class="far fa-clock me-1"></i> Ends in 12h 45m</small>
+              </div>
+              <h5 class="fw-bold mb-1">Ultimate Student Starter Pack</h5>
+              <p class="small text-secondary mb-3">Includes 5 Notebooks, 12 Gel Pens, Highlighters, Ruler & Pencil Case.</p>
+              <div class="d-flex align-items-baseline gap-2 mb-3">
+                <span class="fs-3 fw-bold text-primary">$34.99</span>
+                <span class="text-muted text-decoration-line-through">$55.00</span>
+                <span class="badge bg-success">Save 36%</span>
+              </div>
+              <a href="cart.html" class="btn-custom-primary w-100 text-center justify-content-center add-to-cart-btn" data-title="Ultimate Student Starter Pack">
+                <i class="fas fa-shopping-cart me-2"></i> Claim Bundle Deal
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- B2B Wholesale & School Partnership Section -->
+  <section class="py-5" style="background-color: var(--surface);">
+    <div class="container py-3">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=80&w=800&auto=format&fit=crop" 
+               alt="Classroom Education Partnership" 
+               class="img-fluid rounded-4 shadow-md">
+        </div>
+        <div class="col-lg-6">
+          <span class="section-tag"><i class="fas fa-school me-1"></i> Educational & Corporate Procurement</span>
+          <h2 class="section-heading">Wholesale Supply Solutions for Schools & Businesses</h2>
+          <p class="text-secondary mb-4">
+            We partner with K-12 school districts, universities, private academies, and corporate offices to deliver customized stationery packages with dedicated account management and tax-exempt purchasing.
+          </p>
+          <div class="row g-3 mb-4">
+            <div class="col-sm-6">
+              <div class="d-flex align-items-start gap-3">
+                <i class="fas fa-check-circle text-teal fs-4 mt-1" style="color: var(--secondary);"></i>
+                <div>
+                  <h6 class="fw-bold mb-1">Tiered Quantity Discounts</h6>
+                  <p class="small text-secondary mb-0">Up to 45% off bulk orders.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="d-flex align-items-start gap-3">
+                <i class="fas fa-check-circle text-teal fs-4 mt-1" style="color: var(--secondary);"></i>
+                <div>
+                  <h6 class="fw-bold mb-1">Net-30 Invoicing</h6>
+                  <p class="small text-secondary mb-0">Seamless PO & school approval.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <a href="bulk-orders.html" class="btn-custom-primary">
+            <i class="fas fa-file-invoice-dollar me-2"></i> Request Wholesale Quotation
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Stationery Brands -->
+  <section class="py-5" style="background-color: var(--surface-alt);">
+    <div class="container py-3 text-center">
+      <span class="section-tag">Trusted Quality</span>
+      <h2 class="section-heading mb-4">Authorized Stockist of World-Class Brands</h2>
+      <div class="row g-4 justify-content-center align-items-center">
+        <div class="col-4 col-sm-3 col-md-2">
+          <a href="brands.html" class="p-3 bg-white rounded-3 d-block shadow-sm hover-lift fw-bold text-dark text-decoration-none">Faber-Castell</a>
+        </div>
+        <div class="col-4 col-sm-3 col-md-2">
+          <a href="brands.html" class="p-3 bg-white rounded-3 d-block shadow-sm hover-lift fw-bold text-dark text-decoration-none">Pilot Pen</a>
+        </div>
+        <div class="col-4 col-sm-3 col-md-2">
+          <a href="brands.html" class="p-3 bg-white rounded-3 d-block shadow-sm hover-lift fw-bold text-dark text-decoration-none">Moleskine</a>
+        </div>
+        <div class="col-4 col-sm-3 col-md-2">
+          <a href="brands.html" class="p-3 bg-white rounded-3 d-block shadow-sm hover-lift fw-bold text-dark text-decoration-none">Staedtler</a>
+        </div>
+        <div class="col-4 col-sm-3 col-md-2">
+          <a href="brands.html" class="p-3 bg-white rounded-3 d-block shadow-sm hover-lift fw-bold text-dark text-decoration-none">Kokuyo</a>
+        </div>
+        <div class="col-4 col-sm-3 col-md-2">
+          <a href="brands.html" class="p-3 bg-white rounded-3 d-block shadow-sm hover-lift fw-bold text-dark text-decoration-none">Zebra Pen</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Signup Footer Card -->
+  <section class="py-5">
+    <div class="container">
+      <div class="glass-card p-4 p-md-5 text-center" style="background: linear-gradient(135deg, rgba(37, 99, 235, 0.08), rgba(20, 184, 166, 0.08));">
+        <h2 class="fw-bold mb-2">Subscribe to Student & Teacher Perks</h2>
+        <p class="text-secondary mx-auto mb-4" style="max-width: 540px;">Get exclusive discount coupons, back-to-school checklists, and new product launch notifications directly in your inbox.</p>
+        <form class="d-flex flex-column flex-sm-row justify-content-center gap-2 mx-auto" style="max-width: 500px;" onsubmit="event.preventDefault(); alert('Thank you for subscribing to PaperCraft rewards!');">
+          <input type="email" class="form-control form-control-lg" placeholder="Enter your school or office email..." required style="border-radius: 12px;">
+          <button type="submit" class="btn-custom-primary btn-lg text-nowrap"><i class="fas fa-paper-plane me-1"></i> Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (4 Columns) -->
+  <!-- Footer (4 Columns) -->
+  <footer class="footer-custom">
+    <div class="container">
+      <div class="row g-4 mb-5">
+        <!-- Col 1: Store Overview -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <a href="index.html" class="brand-logo text-white mb-3 d-inline-flex align-items-center gap-2" style="font-size: 1.5rem; text-decoration: none;">
+            <i class="fas fa-pen-nib text-warning"></i> <span>PaperCraft</span>
+          </a>
+          <p class="small text-light mb-3">
+            Your premier destination for high-grade stationery, academic school supplies, fine art materials, and wholesale corporate desk accessories.
+          </p>
+          <div class="small mb-2 text-light"><i class="fas fa-map-marker-alt text-primary me-2"></i> 742 Evergreen Terrace, Academic Plaza, NY 10001</div>
+          <div class="small mb-2 text-light"><i class="fas fa-phone-alt text-primary me-2"></i> +1 (800) 555-PAPER / +1 (800) 555-7273</div>
+          <div class="small text-light"><i class="fas fa-envelope text-primary me-2"></i> support@papercraft-supplies.com</div>
+        </div>
+
+        <!-- Col 2: Product Categories -->
+        <div class="col-6 col-md-6 col-lg-2">
+          <h5 class="footer-title">Categories</h5>
+          <ul class="footer-links">
+            <li><a href="writing-supplies.html">Writing Tools</a></li>
+            <li><a href="notebooks.html">Notebooks & Planners</a></li>
+            <li><a href="art-craft.html">Art & Craft Kits</a></li>
+            <li><a href="office-supplies.html">Office Supplies</a></li>
+            <li><a href="school-bags.html">Backpacks & Cases</a></li>
+            <li><a href="classroom-supplies.html">Teacher Supplies</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Customer Support -->
+        <div class="col-6 col-md-6 col-lg-3">
+          <h5 class="footer-title">Customer Care</h5>
+          <ul class="footer-links">
+            <li><a href="order-tracking.html">Track Order Status</a></li>
+            <li><a href="bulk-orders.html">Bulk Order Quotes</a></li>
+            <li><a href="faq.html">Store FAQ & Shipping</a></li>
+            <li><a href="wishlist.html">My Wishlist</a></li>
+            <li><a href="compare.html">Product Comparison</a></li>
+            <li><a href="contact.html">Store Locations & Hours</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Newsletter & Social -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <h5 class="footer-title">Connect With Us</h5>
+          <p class="small text-light mb-3">Follow us for creative inspiration, study setups, and seasonal giveaways!</p>
+          <div class="social-icons mb-3">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+          <div class="d-flex align-items-center gap-2 mt-3 pt-3 border-top border-secondary">
+            <i class="fab fa-cc-visa fs-3 text-light"></i>
+            <i class="fab fa-cc-mastercard fs-3 text-light"></i>
+            <i class="fab fa-cc-paypal fs-3 text-light"></i>
+            <i class="fab fa-cc-apple-pay fs-3 text-light"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="row pt-4 border-top border-secondary text-center text-md-start">
+        <div class="col-md-6 small text-secondary">
+          &copy; 2026 PaperCraft Stationery Store. All rights reserved.
+        </div>
+        <div class="col-md-6 text-md-end small text-secondary mt-2 mt-md-0 d-flex flex-wrap justify-content-center justify-content-md-end gap-4">
+          <a href="faq.html" class="text-secondary text-decoration-none">Privacy Policy</a>
+          <a href="faq.html" class="text-secondary text-decoration-none">Terms of Service</a>
+          <a href="faq.html" class="text-secondary text-decoration-none">Accessibility Statement</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quick View Custom Modal -->
+  <div class="custom-modal" id="quickViewModal" style="display: none; position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(15, 23, 42, 0.7); z-index: 1080; align-items: center; justify-content: center; padding: 20px;">
+    <div class="bg-surface p-4 rounded-4 shadow-lg position-relative" style="max-width: 700px; width: 100%; background-color: var(--surface);">
+      <button class="icon-btn modal-close position-absolute top-0 end-0 m-3"><i class="fas fa-times"></i></button>
+      <div class="row g-4 align-items-center">
+        <div class="col-md-6 text-center">
+          <img src="" alt="Product Image" class="modal-product-img img-fluid rounded-3" style="max-height: 280px; object-fit: contain;">
+        </div>
+        <div class="col-md-6">
+          <span class="badge bg-secondary text-white mb-2">In Stock</span>
+          <h4 class="modal-product-title fw-bold mb-2">Product Title</h4>
+          <h3 class="modal-product-price text-primary fw-bold mb-3">$0.00</h3>
+          <p class="small text-secondary mb-4">High-quality stationery item crafted for precision, comfort, and everyday durability.</p>
+          <div class="d-flex align-items-center gap-3 mb-4">
+            <div class="qty-selector d-flex align-items-center border rounded-3 overflow-hidden">
+              <button class="btn btn-sm btn-light qty-minus px-3">-</button>
+              <input type="number" class="form-control form-control-sm text-center border-0 qty-input" value="1" style="width: 50px;">
+              <button class="btn btn-sm btn-light qty-plus px-3">+</button>
+            </div>
+            <button class="btn-custom-primary add-to-cart-btn flex-grow-1 text-center justify-content-center" data-title="Selected Item">
+              <i class="fas fa-shopping-cart me-2"></i> Add to Cart
+            </button>
+          </div>
+          <a href="product-details.html" class="small text-primary text-decoration-none fw-semibold">View Full Details & Technical Specs &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,230 @@
+/* ==========================================================================
+   Stationery Store - Dark Mode Stylesheet
+   Applies when [data-theme="dark"] is set on <html> or <body>
+   ========================================================================== */
+
+[data-theme="dark"] {
+  /* Color Palette - Dark Mode */
+  --bg-main: #0F172A;
+  --surface: #1E293B;
+  --surface-alt: #334155;
+  --border-color: #334155;
+  
+  --text-primary: #F8FAFC;
+  --text-secondary: #CBD5E1;
+  --text-muted: #94A3B8;
+
+  --primary: #38BDF8;          /* Bright Sky Blue for Dark Theme */
+  --primary-hover: #0284C7;
+  --secondary: #2DD4BF;        /* Bright Teal for Dark Theme */
+  --secondary-hover: #14B8A6;
+  --accent: #FBBF24;           /* Warm Amber for Dark Theme */
+  --highlight: #F87171;
+
+  --glass-bg: rgba(30, 41, 59, 0.75);
+  --glass-border: 1px solid rgba(255, 255, 255, 0.10);
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.35);
+
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 10px 25px -5px rgba(0, 0, 0, 0.5);
+}
+
+[data-theme="dark"] body {
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] h1, 
+[data-theme="dark"] h2, 
+[data-theme="dark"] h3, 
+[data-theme="dark"] h4, 
+[data-theme="dark"] h5, 
+[data-theme="dark"] h6 {
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .navbar-custom {
+  background-color: var(--surface);
+  border-bottom-color: var(--border-color);
+}
+
+[data-theme="dark"] .nav-link-custom {
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .nav-link-custom:hover,
+[data-theme="dark"] .nav-link-custom.active {
+  background-color: var(--surface-alt);
+  color: var(--primary);
+}
+
+[data-theme="dark"] .nav-dropdown-menu {
+  background-color: var(--surface);
+  border-color: var(--border-color);
+  box-shadow: var(--shadow-lg);
+}
+
+[data-theme="dark"] .nav-dropdown-item {
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .nav-dropdown-item:hover {
+  background-color: var(--surface-alt);
+  color: var(--primary);
+}
+
+[data-theme="dark"] .product-card,
+[data-theme="dark"] .category-card,
+[data-theme="dark"] .glass-card,
+[data-theme="dark"] .glass-banner {
+  background-color: var(--surface);
+  border-color: var(--border-color);
+}
+
+[data-theme="dark"] .product-thumb {
+  background-color: #0F172A;
+}
+
+[data-theme="dark"] .product-title a {
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .product-price-row {
+  border-top-color: var(--border-color);
+}
+
+[data-theme="dark"] .icon-btn {
+  background-color: var(--surface-alt);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+[data-theme="dark"] .icon-btn:hover {
+  background-color: var(--primary);
+  color: #0F172A;
+}
+
+[data-theme="dark"] .btn-custom-outline {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+[data-theme="dark"] .btn-custom-outline:hover {
+  background-color: var(--primary);
+  color: #0F172A;
+}
+
+[data-theme="dark"] .breadcrumb-banner {
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.12), rgba(45, 212, 191, 0.12));
+  border-bottom-color: var(--border-color);
+}
+
+[data-theme="dark"] .mobile-drawer {
+  background-color: var(--surface);
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .form-control,
+[data-theme="dark"] .form-select {
+  background-color: var(--surface);
+  border-color: var(--border-color);
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .form-control:hover,
+[data-theme="dark"] .form-select:hover {
+  border-color: #475569;
+}
+
+[data-theme="dark"] .form-control:focus,
+[data-theme="dark"] .form-select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.25);
+  background-color: var(--surface);
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .form-control::placeholder {
+  color: var(--text-muted);
+}
+
+[data-theme="dark"] .input-group-text {
+  background-color: var(--surface-alt);
+  border-color: var(--border-color);
+  color: var(--text-secondary);
+}
+
+[data-theme="dark"] .qty-selector {
+  background-color: var(--surface);
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .qty-selector .btn {
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .qty-selector .btn:hover {
+  background-color: var(--surface-alt);
+  color: var(--primary);
+}
+
+[data-theme="dark"] .form-check-input {
+  background-color: var(--surface);
+  border-color: var(--border-color);
+}
+
+[data-theme="dark"] .btn-outline-secondary {
+  border-color: var(--border-color);
+  color: var(--text-secondary);
+}
+
+[data-theme="dark"] .btn-outline-secondary:hover,
+[data-theme="dark"] .btn-outline-secondary.active {
+  background-color: var(--surface-alt);
+  color: var(--primary);
+  border-color: var(--primary);
+}
+
+[data-theme="dark"] .custom-table th {
+  background-color: var(--surface-alt);
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .custom-table td {
+  background-color: var(--surface);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+[data-theme="dark"] .section-tag {
+  background-color: rgba(56, 189, 248, 0.15);
+  color: var(--primary);
+}
+
+[data-theme="dark"] .glass-card-auth {
+  background-color: var(--surface);
+  border-color: var(--border-color);
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.45);
+}
+
+[data-theme="dark"] .auth-social-btn-redesign {
+  background-color: var(--surface);
+  border-color: var(--border-color);
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .auth-social-btn-redesign:hover {
+  background-color: var(--surface-alt);
+  border-color: var(--primary);
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .auth-nav-tabs {
+  background-color: var(--surface-alt);
+}
+
+[data-theme="dark"] .auth-nav-tab.active {
+  background-color: var(--surface);
+  color: var(--primary);
+}

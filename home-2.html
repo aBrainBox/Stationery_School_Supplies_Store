@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PaperCraft | Wholesale Office & School Supplies Store (Home 2)</title>
+  <meta name="description" content="Corporate office stationery, teacher supply packs, and B2B wholesale school purchasing portal with bulk discount calculator and direct quote requests.">
+  <meta name="keywords" content="office stationery, school wholesale, bulk paper, teacher supplies, office desk accessories">
+
+  <!-- Favicon -->
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/2541/2541991.png" type="image/png">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/dark.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+
+  <script src="assets/js/theme-toggle.js"></script>
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar text-center">
+    <div class="container d-flex justify-content-between align-items-center">
+      <span><i class="fas fa-building me-2"></i> Corporate & Educational Portal: Tax-exempt purchasing & Net-30 invoicing available.</span>
+      <a href="bulk-orders.html" class="text-warning fw-bold text-decoration-none d-none d-md-inline">Request B2B Quote &rarr;</a>
+    </div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="navbar-custom">
+    <div class="container d-flex justify-content-between align-items-center">
+      <a href="index.html" class="brand-logo"><i class="fas fa-pen-nib"></i> <span>PaperCraft</span></a>
+
+      <nav class="d-none d-lg-flex align-items-center gap-1">
+        <div class="nav-dropdown">
+          <a href="index.html" class="nav-link-custom active">
+            Home <i class="fas fa-chevron-down ms-1" style="font-size: 0.75rem;"></i>
+          </a>
+          <ul class="nav-dropdown-menu">
+            <li><a href="index.html" class="nav-dropdown-item"><i class="fas fa-store text-primary"></i> Home 1 (Retail)</a></li>
+            <li><a href="home-2.html" class="nav-dropdown-item"><i class="fas fa-building text-teal"></i> Home 2 (B2B & Office)</a></li>
+          </ul>
+        </div>
+        <a href="shop.html" class="nav-link-custom">Shop</a>
+        <a href="office-supplies.html" class="nav-link-custom">Office</a>
+        <a href="back-to-school.html" class="nav-link-custom">Back to School</a>
+        <a href="bulk-orders.html" class="nav-link-custom">Bulk Orders</a>
+        <a href="blog.html" class="nav-link-custom">Blog</a>
+        <a href="contact.html" class="nav-link-custom">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle-btn" aria-label="Toggle Dark/Light Mode"><i class="fas fa-moon"></i></button>
+        <button class="icon-btn rtl-toggle-btn" aria-label="Toggle RTL Layout" title="Toggle RTL / LTR Layout" style="font-weight: 700; font-size: 0.75rem; font-family: var(--font-heading);">RTL</button>
+        <a href="compare.html" class="icon-btn d-none d-sm-inline-flex" title="Product Comparison"><i class="fas fa-columns"></i></a>
+        <a href="wishlist.html" class="icon-btn" title="Saved Items"><i class="far fa-heart"></i><span class="badge-count wishlist-badge-count">5</span></a>
+        <a href="cart.html" class="icon-btn" title="Shopping Cart"><i class="fas fa-shopping-bag"></i><span class="badge-count cart-badge-count">3</span></a>
+        <a href="signup.html" class="icon-btn" title="Sign Up / Register"><i class="fas fa-user-plus"></i></a>
+        <button class="icon-btn mobile-menu-toggle d-lg-none" aria-label="Open Mobile Menu"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <a href="index.html" class="brand-logo" style="font-size: 1.3rem;"><i class="fas fa-pen-nib"></i> PaperCraft</a>
+      <button class="icon-btn" id="drawerClose"><i class="fas fa-times"></i></button>
+    </div>
+    <ul class="list-unstyled d-flex flex-column gap-2">
+      <li><a href="index.html" class="nav-link-custom">Home 1 (Retail)</a></li>
+      <li><a href="home-2.html" class="nav-link-custom active">Home 2 (Wholesale & B2B)</a></li>
+      <li><a href="shop.html" class="nav-link-custom">All Products</a></li>
+      <li><a href="office-supplies.html" class="nav-link-custom">Office Supplies</a></li>
+      <li><a href="bulk-orders.html" class="nav-link-custom text-primary">Bulk Order Quote</a></li>
+      <li><a href="bundle-deals.html" class="nav-link-custom">Bundle Calculator</a></li>
+      <li><a href="about.html" class="nav-link-custom">About Us</a></li>
+      <li><a href="contact.html" class="nav-link-custom">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section 2 (Office & Wholesale Focus - Compatible in Light & Dark Mode) -->
+  <section class="py-5" style="background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%); color: #FFFFFF;">
+    <div class="container py-4">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <span class="badge bg-teal text-white mb-2 px-3 py-2 fw-bold" style="background-color: var(--secondary);"><i class="fas fa-building me-1"></i> B2B Office & Education Portal</span>
+          <h1 class="display-4 fw-bold text-white mb-3" style="font-family: var(--font-heading);">
+            Streamline Your Office & School Supplies Procurement.
+          </h1>
+          <p class="lead text-light mb-4 opacity-90">
+            Bulk paper, desk organizers, writing instruments, and classroom essentials with custom company branding and guaranteed lowest price matching.
+          </p>
+          <div class="d-flex flex-wrap gap-3 mb-4">
+            <a href="bulk-orders.html" class="btn-custom-secondary btn-lg"><i class="fas fa-file-invoice-dollar me-2"></i> Get Wholesale Quote</a>
+            <a href="office-supplies.html" class="btn btn-outline-light btn-lg fw-semibold" style="border-radius: var(--radius-md);">Browse Office Catalog</a>
+          </div>
+          <div class="d-flex flex-wrap align-items-center gap-4 text-light small pt-3 border-top border-secondary">
+            <div><i class="fas fa-truck-loading text-warning me-1"></i> Pallet Shipping</div>
+            <div><i class="fas fa-shield-alt text-teal me-1" style="color: var(--secondary);"></i> Dedicated Account Manager</div>
+            <div><i class="fas fa-percent text-danger me-1"></i> Tax-Exempt Form UI</div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <!-- Glassmorphic Interactive Bulk Calculator Card (Light & Dark Theme Compatible) -->
+          <div class="glass-card p-4 p-md-5 rounded-4 shadow-lg border" style="background: var(--surface); color: var(--text-primary); border-color: var(--border-color) !important;">
+            <h4 class="fw-bold mb-3" style="color: var(--text-primary);"><i class="fas fa-calculator text-primary me-2"></i> Instant Quantity Discount Calculator</h4>
+            <p class="small text-secondary mb-4">Select items to preview volume savings for your business or school district.</p>
+            
+            <div class="mb-3">
+              <label class="form-label fw-semibold small">Select Main Supply Item</label>
+              <select class="form-select" id="calcItemSelect">
+                <option value="12.99" data-name="A4 Copy Paper Reams (Case of 5)">A4 Premium Copy Paper (Case of 5 Reams) - $35.00/case</option>
+                <option value="1.20" data-name="Executive Gel Pens Box of 50">Executive Gel Pens (Box of 50) - $25.00/box</option>
+                <option value="3.50" data-name="Spiral Notebooks 100-Pack">Spiral Notebooks (100-Pack Carton) - $180.00/carton</option>
+              </select>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label fw-semibold small">Select Order Quantity (Units)</label>
+              <input type="range" class="form-range" id="calcRange" min="10" max="500" step="10" value="50">
+              <div class="d-flex justify-content-between small text-secondary fw-bold">
+                <span>10 units (10% Off)</span>
+                <span class="text-primary fs-6" id="calcQtyVal">50 units (25% Off)</span>
+                <span>500+ units (45% Off)</span>
+              </div>
+            </div>
+
+            <div class="p-3 rounded-3 mb-4 d-flex justify-content-between align-items-center border" style="background-color: var(--surface-alt); border-color: var(--border-color) !important;">
+              <div>
+                <small class="text-secondary d-block">Estimated Total Cost</small>
+                <span class="fs-3 fw-bold text-primary" id="calcTotalPrice">$1,312.50</span>
+              </div>
+              <div class="text-end">
+                <small class="text-success fw-bold d-block"><i class="fas fa-piggy-bank me-1"></i> Your Savings</small>
+                <span class="fs-5 fw-bold text-success" id="calcSavingsPrice">$437.50</span>
+              </div>
+            </div>
+
+            <a href="bulk-orders.html" class="btn-custom-primary btn-lg w-100 text-center justify-content-center">
+              Submit PO / RFQ Request &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Office & Workspace Categories (Full Width Card Images) -->
+  <section class="py-5">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <span class="section-tag">Corporate Essentials</span>
+        <h2 class="section-heading">Office & Desk Infrastructure</h2>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card border rounded-4 overflow-hidden h-100 hover-lift shadow-sm" style="background-color: var(--surface); border-color: var(--border-color) !important;">
+            <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=700&auto=format&fit=crop" class="card-img-top w-100" alt="Office Desk Supplies" style="height: 220px; object-fit: cover; width: 100%; display: block;">
+            <div class="card-body p-4 d-flex flex-column justify-content-between">
+              <div>
+                <h4 class="fw-bold mb-2">Desk Organizers & Trays</h4>
+                <p class="text-secondary small mb-3">Keep workspaces tidy with acrylic sorters, mesh pen holders, and file trays.</p>
+              </div>
+              <a href="office-supplies.html" class="fw-bold text-primary text-decoration-none">Explore Desk Accessories &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card border rounded-4 overflow-hidden h-100 hover-lift shadow-sm" style="background-color: var(--surface); border-color: var(--border-color) !important;">
+            <img src="https://images.unsplash.com/photo-1586075010923-2dd4570fb338?q=80&w=700&auto=format&fit=crop" class="card-img-top w-100" alt="Paper & Envelopes" style="height: 220px; object-fit: cover; width: 100%; display: block;">
+            <div class="card-body p-4 d-flex flex-column justify-content-between">
+              <div>
+                <h4 class="fw-bold mb-2">Premium Printing & Copy Paper</h4>
+                <p class="text-secondary small mb-3">High-whiteness A4, Letter, and Legal paper reams engineered for zero printer jams.</p>
+              </div>
+              <a href="office-supplies.html" class="fw-bold text-primary text-decoration-none">Explore Paper Stock &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card border rounded-4 overflow-hidden h-100 hover-lift shadow-sm" style="background-color: var(--surface); border-color: var(--border-color) !important;">
+            <img src="https://images.unsplash.com/photo-1456735190827-d1262f71b8a3?q=80&w=700&auto=format&fit=crop" class="card-img-top w-100" alt="Classroom Supplies" style="height: 220px; object-fit: cover; width: 100%; display: block;">
+            <div class="card-body p-4 d-flex flex-column justify-content-between">
+              <div>
+                <h4 class="fw-bold mb-2">Whiteboards & Presentation Tools</h4>
+                <p class="text-secondary small mb-3">Magnetic dry-erase boards, easel pads, and non-toxic dry markers for meetings.</p>
+              </div>
+              <a href="classroom-supplies.html" class="fw-bold text-primary text-decoration-none">Explore Presentation Tools &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Client Testimonials (Symmetrical Alignment & Dual Mode Compatibility) -->
+  <section class="py-5" style="background-color: var(--surface-alt);">
+    <div class="container py-4 text-center">
+      <span class="section-tag">Verified Feedback</span>
+      <h2 class="section-heading mb-5">What Schools & Procurement Managers Say</h2>
+
+      <div class="row g-4 align-items-stretch">
+        <div class="col-md-4">
+          <div class="p-4 rounded-4 shadow-sm h-100 text-start border d-flex flex-column justify-content-between" style="background-color: var(--surface); border-color: var(--border-color) !important;">
+            <div>
+              <div class="rating-stars mb-3"><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i></div>
+              <p class="text-secondary small italic mb-4">"PaperCraft delivered 500 customized student supply kits directly to our school district within 3 business days. Exceptional quality and pricing!"</p>
+            </div>
+            <div class="d-flex align-items-center gap-3 pt-3 border-top" style="border-color: var(--border-color) !important;">
+              <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center fw-bold flex-shrink-0" style="width: 44px; height: 44px;">DR</div>
+              <div>
+                <h6 class="fw-bold mb-0" style="color: var(--text-primary);">Dr. Robert Chen</h6>
+                <small class="text-secondary">Superintendent, St. Jude Academy</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="p-4 rounded-4 shadow-sm h-100 text-start border d-flex flex-column justify-content-between" style="background-color: var(--surface); border-color: var(--border-color) !important;">
+            <div>
+              <div class="rating-stars mb-3"><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i></div>
+              <p class="text-secondary small italic mb-4">"The Net-30 invoicing and dedicated B2B manager made purchasing office stationery for our 4 regional headquarters smooth and hassle-free."</p>
+            </div>
+            <div class="d-flex align-items-center gap-3 pt-3 border-top" style="border-color: var(--border-color) !important;">
+              <div class="rounded-circle text-white d-flex align-items-center justify-content-center fw-bold flex-shrink-0" style="width: 44px; height: 44px; background-color: var(--secondary);">MS</div>
+              <div>
+                <h6 class="fw-bold mb-0" style="color: var(--text-primary);">Michelle Sterling</h6>
+                <small class="text-secondary">Procurement Director, Apex Logistics</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="p-4 rounded-4 shadow-sm h-100 text-start border d-flex flex-column flex-column justify-content-between" style="background-color: var(--surface); border-color: var(--border-color) !important;">
+            <div>
+              <div class="rating-stars mb-3"><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i></div>
+              <p class="text-secondary small italic mb-4">"As an art instructor, finding authentic Moleskine notebooks and pigment fineliners in bulk at these rates is unbelievable. Highly recommended!"</p>
+            </div>
+            <div class="d-flex align-items-center gap-3 pt-3 border-top" style="border-color: var(--border-color) !important;">
+              <div class="rounded-circle bg-warning text-dark d-flex align-items-center justify-content-center fw-bold flex-shrink-0" style="width: 44px; height: 44px;">JA</div>
+              <div>
+                <h6 class="fw-bold mb-0" style="color: var(--text-primary);">Julian Vance</h6>
+                <small class="text-secondary">Lead Fine Art Faculty, City College</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 1: B2B Perks & Bulk Supply Benefits -->
+  <section class="py-5">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <span class="section-tag"><i class="fas fa-award me-1"></i> Corporate Advantage</span>
+        <h2 class="section-heading">Why Leading Enterprises Choose PaperCraft B2B</h2>
+        <p class="text-secondary mx-auto" style="max-width: 600px;">Tailored corporate purchasing programs built for volume savings, priority fulfillment, and tax-exempt compliance.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Benefit 1 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="p-4 rounded-4 shadow-sm border h-100 text-center hover-lift" style="background-color: var(--surface); border-color: var(--border-color) !important;">
+            <div class="rounded-circle bg-primary bg-opacity-10 text-primary mx-auto mb-3 d-flex align-items-center justify-content-center" style="width: 64px; height: 64px; font-size: 1.6rem;">
+              <i class="fas fa-user-tie"></i>
+            </div>
+            <h4 class="fw-bold mb-2">Dedicated Account Manager</h4>
+            <p class="text-secondary small mb-0">Direct phone line and email access to a senior procurement specialist for custom RFQ quotes.</p>
+          </div>
+        </div>
+
+        <!-- Benefit 2 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="p-4 rounded-4 shadow-sm border h-100 text-center hover-lift" style="background-color: var(--surface); border-color: var(--border-color) !important;">
+            <div class="rounded-circle bg-success bg-opacity-10 text-success mx-auto mb-3 d-flex align-items-center justify-content-center" style="width: 64px; height: 64px; font-size: 1.6rem;">
+              <i class="fas fa-file-invoice-dollar"></i>
+            </div>
+            <h4 class="fw-bold mb-2">Net-30 Invoicing Terms</h4>
+            <p class="text-secondary small mb-0">Flexible credit lines, digital purchase order processing, and tax-exempt purchasing portals.</p>
+          </div>
+        </div>
+
+        <!-- Benefit 3 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="p-4 rounded-4 shadow-sm border h-100 text-center hover-lift" style="background-color: var(--surface); border-color: var(--border-color) !important;">
+            <div class="rounded-circle bg-warning bg-opacity-10 text-warning mx-auto mb-3 d-flex align-items-center justify-content-center" style="width: 64px; height: 64px; font-size: 1.6rem;">
+              <i class="fas fa-stamp"></i>
+            </div>
+            <h4 class="fw-bold mb-2">Custom Logo Branding</h4>
+            <p class="text-secondary small mb-0">Custom debossing and logo printing on notebooks, pens, portfolios, and welcome kits.</p>
+          </div>
+        </div>
+
+        <!-- Benefit 4 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="p-4 rounded-4 shadow-sm border h-100 text-center hover-lift" style="background-color: var(--surface); border-color: var(--border-color) !important;">
+            <div class="rounded-circle bg-info bg-opacity-10 text-info mx-auto mb-3 d-flex align-items-center justify-content-center" style="width: 64px; height: 64px; font-size: 1.6rem;">
+              <i class="fas fa-truck-fast"></i>
+            </div>
+            <h4 class="fw-bold mb-2">Priority Pallet Freight</h4>
+            <p class="text-secondary small mb-0">Free nationwide pallet delivery on bulk orders over $500 with real-time tracking.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Procurement Checklist & B2B FAQ -->
+  <section class="py-5" style="background-color: var(--surface-alt);">
+    <div class="container py-4">
+      <div class="row g-5 align-items-center">
+        <!-- Col 1: Setup Checklist -->
+        <div class="col-lg-6">
+          <div class="p-4 p-md-5 rounded-4 shadow-sm border" style="background-color: var(--surface); border-color: var(--border-color) !important;">
+            <span class="section-tag mb-2 d-inline-block"><i class="fas fa-clipboard-check me-1"></i> Office Launch Guide</span>
+            <h3 class="fw-bold mb-3">Corporate Office Supply Checklist</h3>
+            <p class="text-secondary small mb-4">Ensure your workspace is fully operational from day one with our curated infrastructure checklist.</p>
+            
+            <div class="d-flex flex-column gap-3">
+              <div class="d-flex align-items-start gap-3">
+                <i class="fas fa-check-circle text-success fs-5 mt-1"></i>
+                <div>
+                  <h6 class="fw-bold mb-1">High-Whiteness Copy Paper Reams</h6>
+                  <p class="text-secondary small mb-0">20lb & 24lb A4 stock for zero-jam printing.</p>
+                </div>
+              </div>
+              <div class="d-flex align-items-start gap-3">
+                <i class="fas fa-check-circle text-success fs-5 mt-1"></i>
+                <div>
+                  <h6 class="fw-bold mb-1">Ergonomic Mesh Desk Organizers</h6>
+                  <p class="text-secondary small mb-0">Multi-tier letter sorters, pen caddies & drawer trays.</p>
+                </div>
+              </div>
+              <div class="d-flex align-items-start gap-3">
+                <i class="fas fa-check-circle text-success fs-5 mt-1"></i>
+                <div>
+                  <h6 class="fw-bold mb-1">Magnetic Presentation Whiteboards</h6>
+                  <p class="text-secondary small mb-0">Non-ghosting dry erase surfaces & non-toxic markers.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-4 pt-3 border-top" style="border-color: var(--border-color) !important;">
+              <a href="bulk-orders.html" class="btn-custom-primary w-100 text-center justify-content-center">Download PDF Checklist & Quote &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Col 2: Procurement FAQ -->
+        <div class="col-lg-6">
+          <span class="section-tag mb-2 d-inline-block"><i class="fas fa-question-circle me-1"></i> Questions & Answers</span>
+          <h2 class="section-heading mb-4">Enterprise Procurement FAQ</h2>
+          
+          <div class="accordion custom-accordion" id="b2bFaqAccordion">
+            <div class="accordion-item mb-3 border rounded-3 overflow-hidden" style="background-color: var(--surface); border-color: var(--border-color) !important;">
+              <h2 class="accordion-header" id="headingOne">
+                <button class="accordion-button fw-bold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne" style="background-color: var(--surface); color: var(--text-primary);">
+                  How do we apply for Net-30 invoicing terms?
+                </button>
+              </h2>
+              <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#b2bFaqAccordion">
+                <div class="accordion-body text-secondary small">
+                  Simply submit our online RFQ application or contact our B2B team. Approval typically takes under 2 business hours for verified registered businesses and educational institutions.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item mb-3 border rounded-3 overflow-hidden" style="background-color: var(--surface); border-color: var(--border-color) !important;">
+              <h2 class="accordion-header" id="headingTwo">
+                <button class="accordion-button fw-bold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo" style="background-color: var(--surface); color: var(--text-primary);">
+                  Can we order sample kits before placing bulk orders?
+                </button>
+              </h2>
+              <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#b2bFaqAccordion">
+                <div class="accordion-body text-secondary small">
+                  Yes! We offer complimentary sample packs for paper stock, gel pens, and desk accessories to verified purchasing directors upon request.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item border rounded-3 overflow-hidden" style="background-color: var(--surface); border-color: var(--border-color) !important;">
+              <h2 class="accordion-header" id="headingThree">
+                <button class="accordion-button fw-bold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree" style="background-color: var(--surface); color: var(--text-primary);">
+                  Do you support tax-exempt purchasing?
+                </button>
+              </h2>
+              <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#b2bFaqAccordion">
+                <div class="accordion-body text-secondary small">
+                  Absolutely. Upload your state tax exemption certificate in your B2B account portal to automatically waive sales tax on all standard and wholesale orders.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (4 Columns) -->
+  <footer class="footer-custom">
+    <div class="container">
+      <div class="row g-4 mb-5">
+        <!-- Col 1: Store Overview -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <a href="index.html" class="brand-logo text-white mb-3 d-inline-flex align-items-center gap-2" style="font-size: 1.5rem; text-decoration: none;">
+            <i class="fas fa-pen-nib text-warning"></i> <span>PaperCraft</span>
+          </a>
+          <p class="small text-light mb-3">
+            Your premier destination for high-grade stationery, academic school supplies, fine art materials, and wholesale corporate desk accessories.
+          </p>
+          <div class="small mb-2 text-light"><i class="fas fa-map-marker-alt text-primary me-2"></i> 742 Evergreen Terrace, Academic Plaza, NY 10001</div>
+          <div class="small mb-2 text-light"><i class="fas fa-phone-alt text-primary me-2"></i> +1 (800) 555-PAPER / +1 (800) 555-7273</div>
+          <div class="small text-light"><i class="fas fa-envelope text-primary me-2"></i> support@papercraft-supplies.com</div>
+        </div>
+
+        <!-- Col 2: Product Categories -->
+        <div class="col-6 col-md-6 col-lg-2">
+          <h5 class="footer-title">Categories</h5>
+          <ul class="footer-links">
+            <li><a href="writing-supplies.html">Writing Tools</a></li>
+            <li><a href="notebooks.html">Notebooks & Planners</a></li>
+            <li><a href="art-craft.html">Art & Craft Kits</a></li>
+            <li><a href="office-supplies.html">Office Supplies</a></li>
+            <li><a href="school-bags.html">Backpacks & Cases</a></li>
+            <li><a href="classroom-supplies.html">Teacher Supplies</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Customer Support -->
+        <div class="col-6 col-md-6 col-lg-3">
+          <h5 class="footer-title">Customer Care</h5>
+          <ul class="footer-links">
+            <li><a href="order-tracking.html">Track Order Status</a></li>
+            <li><a href="bulk-orders.html">Bulk Order Quotes</a></li>
+            <li><a href="faq.html">Store FAQ & Shipping</a></li>
+            <li><a href="wishlist.html">My Wishlist</a></li>
+            <li><a href="compare.html">Product Comparison</a></li>
+            <li><a href="contact.html">Store Locations & Hours</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Newsletter & Social -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <h5 class="footer-title">Connect With Us</h5>
+          <p class="small text-light mb-3">Follow us for creative inspiration, study setups, and seasonal giveaways!</p>
+          <div class="social-icons mb-3">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+          <div class="d-flex align-items-center gap-2 mt-3 pt-3 border-top border-secondary">
+            <i class="fab fa-cc-visa fs-3 text-light"></i>
+            <i class="fab fa-cc-mastercard fs-3 text-light"></i>
+            <i class="fab fa-cc-paypal fs-3 text-light"></i>
+            <i class="fab fa-cc-apple-pay fs-3 text-light"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="row pt-4 border-top border-secondary text-center text-md-start">
+        <div class="col-md-6 small text-secondary">
+          &copy; 2026 PaperCraft Stationery Store. All rights reserved.
+        </div>
+        <div class="col-md-6 text-md-end small text-secondary mt-2 mt-md-0 d-flex flex-wrap justify-content-center justify-content-md-end gap-4">
+          <a href="faq.html" class="text-secondary text-decoration-none">Privacy Policy</a>
+          <a href="faq.html" class="text-secondary text-decoration-none">Terms of Service</a>
+          <a href="faq.html" class="text-secondary text-decoration-none">Accessibility Statement</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    // Interactive Bulk Calculator Script for Home-2
+    const itemSel = document.getElementById('calcItemSelect');
+    const range = document.getElementById('calcRange');
+    const qtyVal = document.getElementById('calcQtyVal');
+    const totalEl = document.getElementById('calcTotalPrice');
+    const saveEl = document.getElementById('calcSavingsPrice');
+
+    if (itemSel && range && qtyVal && totalEl && saveEl) {
+      function updateCalc() {
+        const unitPrice = parseFloat(itemSel.value);
+        const qty = parseInt(range.value);
+        let discount = 0.10;
+        if (qty >= 100) discount = 0.35;
+        else if (qty >= 50) discount = 0.25;
+        else if (qty >= 20) discount = 0.15;
+
+        qtyVal.textContent = `${qty} units (${Math.round(discount * 100)}% Off)`;
+        const rawTotal = unitPrice * qty;
+        const finalTotal = rawTotal * (1 - discount);
+        const savings = rawTotal - finalTotal;
+
+        totalEl.textContent = `$${finalTotal.toFixed(2)}`;
+        saveEl.textContent = `$${savings.toFixed(2)}`;
+      }
+
+      itemSel.addEventListener('change', updateCalc);
+      range.addEventListener('input', updateCalc);
+      updateCalc();
+    }
+  </script>
+</body>
+</html>

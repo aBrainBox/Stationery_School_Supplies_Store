@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Office Supplies & Desk Accessories | PaperCraft</title>
+  <meta name="description" content="Shop corporate office stationery, desk organizers, staplers, calculators, printing paper reams, and filing supplies with bulk discount options.">
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/2541/2541991.png" type="image/png">
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/dark.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <script src="assets/js/theme-toggle.js"></script>
+</head>
+<body>
+
+  <header class="navbar-custom">
+    <div class="container d-flex justify-content-between align-items-center">
+      <a href="index.html" class="brand-logo"><i class="fas fa-pen-nib"></i> <span>PaperCraft</span></a>
+
+      <nav class="d-none d-lg-flex align-items-center gap-1">
+        <div class="nav-dropdown">
+          <a href="index.html" class="nav-link-custom">
+            Home <i class="fas fa-chevron-down ms-1" style="font-size: 0.75rem;"></i>
+          </a>
+          <ul class="nav-dropdown-menu">
+            <li><a href="index.html" class="nav-dropdown-item"><i class="fas fa-store text-primary"></i> Home 1 (Retail)</a></li>
+            <li><a href="home-2.html" class="nav-dropdown-item"><i class="fas fa-building text-teal"></i> Home 2 (B2B & Office)</a></li>
+          </ul>
+        </div>
+        <a href="shop.html" class="nav-link-custom">Shop</a>
+        <a href="office-supplies.html" class="nav-link-custom active">Office</a>
+        <a href="back-to-school.html" class="nav-link-custom">Back to School</a>
+        <a href="bulk-orders.html" class="nav-link-custom">Bulk Orders</a>
+        <a href="blog.html" class="nav-link-custom">Blog</a>
+        <a href="contact.html" class="nav-link-custom">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle-btn" aria-label="Toggle Dark/Light Mode"><i class="fas fa-moon"></i></button>
+        <button class="icon-btn rtl-toggle-btn" aria-label="Toggle RTL Layout" title="Toggle RTL / LTR Layout" style="font-weight: 700; font-size: 0.75rem; font-family: var(--font-heading);">RTL</button>
+        <a href="compare.html" class="icon-btn d-none d-sm-inline-flex" title="Product Comparison"><i class="fas fa-columns"></i></a>
+        <a href="wishlist.html" class="icon-btn" title="Saved Items"><i class="far fa-heart"></i><span class="badge-count wishlist-badge-count">5</span></a>
+        <a href="cart.html" class="icon-btn" title="Shopping Cart"><i class="fas fa-shopping-bag"></i><span class="badge-count cart-badge-count">3</span></a>
+        <a href="signup.html" class="icon-btn" title="Sign Up / Register"><i class="fas fa-user-plus"></i></a>
+        <button class="icon-btn mobile-menu-toggle d-lg-none" aria-label="Open Mobile Menu"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Offcanvas Navigation Drawer -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <a href="index.html" class="brand-logo" style="font-size: 1.3rem;">
+        <i class="fas fa-pen-nib"></i> PaperCraft
+      </a>
+      <button class="icon-btn" id="drawerClose"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="mb-4">
+      <form action="shop.html" method="GET">
+        <div class="input-group">
+          <input type="text" class="form-control" placeholder="Search stationery..." style="border-radius: 8px 0 0 8px;">
+          <button class="btn btn-custom-primary" type="submit" style="border-radius: 0 8px 8px 0;"><i class="fas fa-search"></i></button>
+        </div>
+      </form>
+    </div>
+    <ul class="list-unstyled d-flex flex-column gap-2">
+      <li class="px-2 py-1 bg-light rounded-3">
+        <small class="text-muted fw-bold d-block mb-1 text-uppercase" style="font-size: 0.75rem;">Home Pages</small>
+        <a href="index.html" class="nav-link-custom py-1"><i class="fas fa-store me-2 text-primary"></i> Home 1 (Retail)</a>
+        <a href="home-2.html" class="nav-link-custom py-1"><i class="fas fa-building me-2 text-teal"></i> Home 2 (B2B & Office)</a>
+      </li>
+      <li><a href="shop.html" class="nav-link-custom fw-semibold">All Shop</a></li>
+      <li><a href="office-supplies.html" class="nav-link-custom fw-semibold">Office Stationery</a></li>
+      <li><a href="school-bags.html" class="nav-link-custom fw-semibold">Backpacks & Bags</a></li>
+      <li><a href="classroom-supplies.html" class="nav-link-custom fw-semibold">Classroom Supplies</a></li>
+      <li><a href="back-to-school.html" class="nav-link-custom fw-semibold">Back to School Kits</a></li>
+      <li><a href="bundle-deals.html" class="nav-link-custom fw-semibold">Bundle Deals & Calculator</a></li>
+      <li><a href="bulk-orders.html" class="nav-link-custom fw-semibold">Bulk & Wholesale Quotes</a></li>
+      <li><a href="brands.html" class="nav-link-custom fw-semibold">Featured Brands</a></li>
+      <li><a href="about.html" class="nav-link-custom fw-semibold">About Us</a></li>
+      <li><a href="blog.html" class="nav-link-custom fw-semibold">Blog & Study Guides</a></li>
+      <li><a href="faq.html" class="nav-link-custom fw-semibold">Store FAQ</a></li>
+      <li><a href="contact.html" class="nav-link-custom fw-semibold">Contact Store</a></li>
+    </ul>
+    <div class="mt-4 pt-3 border-top d-flex gap-2">
+      <a href="login.html" class="btn-custom-outline w-50 text-center">Login</a>
+      <a href="signup.html" class="btn-custom-primary w-50 text-center">Sign Up</a>
+    </div>
+  </div>
+
+  <div class="breadcrumb-banner">
+    <div class="container text-center">
+      <span class="section-tag"><i class="fas fa-paperclip me-1"></i> Executive Desk Tools</span>
+      <h1 class="display-5 fw-bold mb-2">Corporate Office Stationery & Infrastructure</h1>
+      <p class="text-secondary mx-auto" style="max-width: 600px;">Desk organizers, high-whiteness copy paper, calculators, staplers, and filing binders.</p>
+    </div>
+  </div>
+
+  <section class="pb-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="product-thumb">
+              <span class="badge-tag bestseller">Popular</span>
+              <img src="https://images.unsplash.com/photo-1586075010923-2dd4570fb338?q=80&w=600&auto=format&fit=crop" alt="Desk Organizer">
+            </div>
+            <div class="product-category">Desk Organizers</div>
+            <h3 class="product-title"><a href="product-details.html">Ergonomic Mesh Desk Organizer Caddy</a></h3>
+            <div class="product-price-row">
+              <span class="product-price">$16.75</span>
+              <button class="btn-custom-primary add-to-cart-btn" data-title="Mesh Desk Organizer"><i class="fas fa-cart-plus"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="product-thumb">
+              <img src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?q=80&w=600&auto=format&fit=crop" alt="Calculator">
+            </div>
+            <div class="product-category">Calculators</div>
+            <h3 class="product-title"><a href="product-details.html">Dual-Power Desktop Financial Calculator</a></h3>
+            <div class="product-price-row">
+              <span class="product-price">$21.00</span>
+              <button class="btn-custom-primary add-to-cart-btn" data-title="Desktop Calculator"><i class="fas fa-cart-plus"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="product-thumb">
+              <span class="badge-tag sale">-30% Bulk</span>
+              <img src="https://images.unsplash.com/photo-1586075010923-2dd4570fb338?q=80&w=600&auto=format&fit=crop" alt="Paper Reams">
+            </div>
+            <div class="product-category">Printing Paper</div>
+            <h3 class="product-title"><a href="product-details.html">Premium A4 Copy Paper (Case of 5 Reams / 2500 Sheets)</a></h3>
+            <div class="product-price-row">
+              <span class="product-price">$35.00</span>
+              <button class="btn-custom-primary add-to-cart-btn" data-title="A4 Copy Paper Case"><i class="fas fa-cart-plus"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="product-thumb">
+              <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?q=80&w=600&auto=format&fit=crop" alt="Stapler Heavy Duty">
+            </div>
+            <div class="product-category">Office Tools</div>
+            <h3 class="product-title"><a href="product-details.html">Heavy Duty Metal Desktop Stapler + 5000 Staples</a></h3>
+            <div class="product-price-row">
+              <span class="product-price">$13.99</span>
+              <button class="btn-custom-primary add-to-cart-btn" data-title="Heavy Duty Stapler"><i class="fas fa-cart-plus"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- New Section: Office Ergonomics & Desk Setup Guide -->
+  <section class="py-5" style="background-color: var(--surface-alt);">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <span class="section-tag"><i class="fas fa-lightbulb me-1"></i> Workplace Productivity</span>
+        <h2 class="section-heading">Corporate Desk Organization & Ergonomics Guide</h2>
+        <p class="text-secondary mx-auto" style="max-width: 600px;">Optimize your executive workspace for maximum efficiency, reduced wrist strain, and seamless document indexing.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Feature 1 -->
+        <div class="col-md-4">
+          <div class="p-4 rounded-4 shadow-sm border h-100 text-start" style="background-color: var(--surface); border-color: var(--border-color) !important;">
+            <div class="rounded-circle bg-primary bg-opacity-10 text-primary mb-3 d-flex align-items-center justify-content-center" style="width: 56px; height: 56px; font-size: 1.4rem;">
+              <i class="fas fa-cubes"></i>
+            </div>
+            <h4 class="fw-bold mb-2">Modular Drawer & Tray Indexing</h4>
+            <p class="text-secondary small mb-0">Separate active daily files from long-term archives using steel mesh sorters and color-coded tab dividers.</p>
+          </div>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="col-md-4">
+          <div class="p-4 rounded-4 shadow-sm border h-100 text-start" style="background-color: var(--surface); border-color: var(--border-color) !important;">
+            <div class="rounded-circle bg-success bg-opacity-10 text-success mb-3 d-flex align-items-center justify-content-center" style="width: 56px; height: 56px; font-size: 1.4rem;">
+              <i class="fas fa-print"></i>
+            </div>
+            <h4 class="fw-bold mb-2">Paper Weight & Brightness Selection</h4>
+            <p class="text-secondary small mb-0">Opt for 20lb standard paper for internal drafts and 24lb high-whiteness reams for client presentations.</p>
+          </div>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="col-md-4">
+          <div class="p-4 rounded-4 shadow-sm border h-100 text-start" style="background-color: var(--surface); border-color: var(--border-color) !important;">
+            <div class="rounded-circle bg-warning bg-opacity-10 text-warning mb-3 d-flex align-items-center justify-content-center" style="width: 56px; height: 56px; font-size: 1.4rem;">
+              <i class="fas fa-calculator"></i>
+            </div>
+            <h4 class="fw-bold mb-2">Dual-Power Desktop Calculators</h4>
+            <p class="text-secondary small mb-0">Ensure zero interruption during financial reporting with solar & battery powered 12-digit desk calculators.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Callout Banner -->
+      <div class="glass-card p-4 p-md-5 mt-5 rounded-4 text-center border" style="background: linear-gradient(135deg, rgba(37, 99, 235, 0.08), rgba(20, 184, 166, 0.08)); border-color: var(--border-color) !important;">
+        <h3 class="fw-bold mb-2">Need Custom Office Stationery Packages?</h3>
+        <p class="text-secondary mx-auto mb-4" style="max-width: 540px;">Get a bulk RFQ quote tailored to your corporate headquarter's exact headcount and budget within 2 hours.</p>
+        <a href="bulk-orders.html" class="btn-custom-primary btn-lg text-nowrap"><i class="fas fa-paper-plane me-1"></i> Request Corporate RFQ Quote &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (4 Columns) -->
+  <footer class="footer-custom">
+    <div class="container">
+      <div class="row g-4 mb-5">
+        <!-- Col 1: Store Overview -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <a href="index.html" class="brand-logo text-white mb-3 d-inline-flex align-items-center gap-2" style="font-size: 1.5rem; text-decoration: none;">
+            <i class="fas fa-pen-nib text-warning"></i> <span>PaperCraft</span>
+          </a>
+          <p class="small text-light mb-3">
+            Your premier destination for high-grade stationery, academic school supplies, fine art materials, and wholesale corporate desk accessories.
+          </p>
+          <div class="small mb-2 text-light"><i class="fas fa-map-marker-alt text-primary me-2"></i> 742 Evergreen Terrace, Academic Plaza, NY 10001</div>
+          <div class="small mb-2 text-light"><i class="fas fa-phone-alt text-primary me-2"></i> +1 (800) 555-PAPER / +1 (800) 555-7273</div>
+          <div class="small text-light"><i class="fas fa-envelope text-primary me-2"></i> support@papercraft-supplies.com</div>
+        </div>
+
+        <!-- Col 2: Product Categories -->
+        <div class="col-6 col-md-6 col-lg-2">
+          <h5 class="footer-title">Categories</h5>
+          <ul class="footer-links">
+            <li><a href="writing-supplies.html">Writing Tools</a></li>
+            <li><a href="notebooks.html">Notebooks & Planners</a></li>
+            <li><a href="art-craft.html">Art & Craft Kits</a></li>
+            <li><a href="office-supplies.html">Office Supplies</a></li>
+            <li><a href="school-bags.html">Backpacks & Cases</a></li>
+            <li><a href="classroom-supplies.html">Teacher Supplies</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Customer Support -->
+        <div class="col-6 col-md-6 col-lg-3">
+          <h5 class="footer-title">Customer Care</h5>
+          <ul class="footer-links">
+            <li><a href="order-tracking.html">Track Order Status</a></li>
+            <li><a href="bulk-orders.html">Bulk Order Quotes</a></li>
+            <li><a href="faq.html">Store FAQ & Shipping</a></li>
+            <li><a href="wishlist.html">My Wishlist</a></li>
+            <li><a href="compare.html">Product Comparison</a></li>
+            <li><a href="contact.html">Store Locations & Hours</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Newsletter & Social -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <h5 class="footer-title">Connect With Us</h5>
+          <p class="small text-light mb-3">Follow us for creative inspiration, study setups, and seasonal giveaways!</p>
+          <div class="social-icons mb-3">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+          <div class="d-flex align-items-center gap-2 mt-3 pt-3 border-top border-secondary">
+            <i class="fab fa-cc-visa fs-3 text-light"></i>
+            <i class="fab fa-cc-mastercard fs-3 text-light"></i>
+            <i class="fab fa-cc-paypal fs-3 text-light"></i>
+            <i class="fab fa-cc-apple-pay fs-3 text-light"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="row pt-4 border-top border-secondary text-center text-md-start">
+        <div class="col-md-6 small text-secondary">
+          &copy; 2026 PaperCraft Stationery Store. All rights reserved.
+        </div>
+        <div class="col-md-6 text-md-end small text-secondary mt-2 mt-md-0 d-flex flex-wrap justify-content-center justify-content-md-end gap-4">
+          <a href="faq.html" class="text-secondary text-decoration-none">Privacy Policy</a>
+          <a href="faq.html" class="text-secondary text-decoration-none">Terms of Service</a>
+          <a href="faq.html" class="text-secondary text-decoration-none">Accessibility Statement</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
