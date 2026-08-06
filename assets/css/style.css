@@ -1011,7 +1011,7 @@ section {
 }
 
 .footer-links li {
-  margin-bottom: 14px;
+  margin-bottom: 20px;
 }
 
 .footer-links a {
@@ -1206,15 +1206,11 @@ a.social-icon:hover {
 .auth-social-icon-wrapper svg {
   margin: 0 !important;
   padding: 0 !important;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  line-height: 1 !important;
   width: 20px;
   height: 20px;
 }
 
-.auth-social-btn-redesign svg,
+.auth-social-btn-redesign svg[fill="currentColor"],
 .auth-social-btn-redesign i {
   color: var(--text-primary);
   fill: currentColor;
@@ -1642,4 +1638,86 @@ a.social-icon:hover {
   opacity: 0.5 !important;
   cursor: not-allowed !important;
   background-color: var(--surface) !important;
+}
+
+/* Hide selected header action icons (theme toggle, RTL toggle, signup) in mobile/tablet view (up to 1024px) */
+@media (max-width: 1024.98px) {
+  .navbar-custom .nav-actions .theme-toggle-btn,
+  .navbar-custom .nav-actions .rtl-toggle-btn,
+  .navbar-custom .nav-actions a[href="signup.html"] {
+    display: none !important;
+  }
+}
+
+/* Show hamburger menu toggle and hide desktop menu in mobile/tablet view (up to 1024px) */
+@media (max-width: 1024.98px) {
+  .navbar-custom nav.d-none.d-lg-flex {
+    display: none !important;
+  }
+  .navbar-custom .mobile-menu-toggle.d-lg-none {
+    display: inline-flex !important;
+  }
+}
+
+/* Custom Premium Accordion Design */
+.custom-accordion .accordion-item {
+  border: 1px solid var(--border-color) !important;
+  border-radius: var(--radius-md) !important;
+  background-color: var(--surface) !important;
+  box-shadow: var(--shadow-sm);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+
+.custom-accordion .accordion-item:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary) !important;
+}
+
+.custom-accordion .accordion-button {
+  background-color: var(--surface) !important;
+  color: var(--text-primary) !important;
+  font-family: var(--font-heading);
+  font-weight: 600 !important;
+  font-size: 1.05rem;
+  padding: 20px 24px;
+  border: none !important;
+  box-shadow: none !important;
+  transition: all 0.3s ease;
+}
+
+.custom-accordion .accordion-button:not(.collapsed) {
+  color: var(--primary) !important;
+  background-color: rgba(37, 99, 235, 0.03) !important;
+  border-bottom: 1px solid var(--border-color) !important;
+}
+
+.custom-accordion .accordion-button::after {
+  background-image: none !important;
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  content: "\f078"; /* fa-chevron-down */
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  transition: transform 0.3s ease, color 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  height: auto;
+}
+
+.custom-accordion .accordion-button:not(.collapsed)::after {
+  content: "\f078";
+  transform: rotate(180deg);
+  color: var(--primary);
+}
+
+.custom-accordion .accordion-body {
+  padding: 24px;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  background-color: var(--surface);
 }

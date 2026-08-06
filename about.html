@@ -50,36 +50,31 @@
       </a>
       <button class="icon-btn" id="drawerClose"><i class="fas fa-times"></i></button>
     </div>
-    <div class="mb-4">
-      <form action="shop.html" method="GET">
-        <div class="input-group">
-          <input type="text" class="form-control" placeholder="Search stationery..." style="border-radius: 8px 0 0 8px;">
-          <button class="btn btn-custom-primary" type="submit" style="border-radius: 0 8px 8px 0;"><i class="fas fa-search"></i></button>
-        </div>
-      </form>
-    </div>
     <ul class="list-unstyled d-flex flex-column gap-2">
-      <li class="px-2 py-1 bg-light rounded-3">
-        <small class="text-muted fw-bold d-block mb-1 text-uppercase" style="font-size: 0.75rem;">Home Pages</small>
-        <a href="index.html" class="nav-link-custom py-1"><i class="fas fa-store me-2 text-primary"></i> Home 1 (Retail)</a>
-        <a href="home-2.html" class="nav-link-custom py-1"><i class="fas fa-building me-2 text-teal"></i> Home 2 (B2B & Office)</a>
+      <li class="drawer-dropdown">
+        <a href="#" class="nav-link-custom fw-semibold drawer-dropdown-toggle d-flex align-items-center justify-content-between w-100">
+          <span>Home</span> <i class="fas fa-chevron-down" style="font-size: 0.8rem; transition: transform 0.3s ease;"></i>
+        </a>
+        <ul class="drawer-submenu list-unstyled ps-3 mt-1" style="display: none;">
+          <li><a href="index.html" class="nav-link-custom py-1 w-100"><i class="fas fa-store me-2 text-primary" style="font-size: 0.85rem;"></i> Home 1 (Retail)</a></li>
+          <li><a href="home-2.html" class="nav-link-custom py-1 w-100"><i class="fas fa-building me-2 text-teal" style="font-size: 0.85rem;"></i> Home 2 (B2B & Office)</a></li>
+        </ul>
       </li>
-      <li><a href="shop.html" class="nav-link-custom fw-semibold">All Shop</a></li>
-      <li><a href="office-supplies.html" class="nav-link-custom fw-semibold">Office Stationery</a></li>
-      <li><a href="school-bags.html" class="nav-link-custom fw-semibold">Backpacks & Bags</a></li>
-      <li><a href="classroom-supplies.html" class="nav-link-custom fw-semibold">Classroom Supplies</a></li>
-      <li><a href="back-to-school.html" class="nav-link-custom fw-semibold">Back to School Kits</a></li>
-      <li><a href="bundle-deals.html" class="nav-link-custom fw-semibold">Bundle Deals & Calculator</a></li>
-      <li><a href="bulk-orders.html" class="nav-link-custom fw-semibold">Bulk & Wholesale Quotes</a></li>
-      <li><a href="brands.html" class="nav-link-custom fw-semibold">Featured Brands</a></li>
-      <li><a href="about.html" class="nav-link-custom fw-semibold">About Us</a></li>
-      <li><a href="blog.html" class="nav-link-custom fw-semibold">Blog & Study Guides</a></li>
-      <li><a href="faq.html" class="nav-link-custom fw-semibold">Store FAQ</a></li>
-      <li><a href="contact.html" class="nav-link-custom fw-semibold">Contact Store</a></li>
+      <li><a href="shop.html" class="nav-link-custom fw-semibold">Shop</a></li>
+      <li><a href="office-supplies.html" class="nav-link-custom fw-semibold">Office</a></li>
+      <li><a href="back-to-school.html" class="nav-link-custom fw-semibold">Back to School</a></li>
+      <li><a href="bulk-orders.html" class="nav-link-custom fw-semibold">Bulk Orders</a></li>
+      <li><a href="blog.html" class="nav-link-custom fw-semibold">Blog</a></li>
+      <li><a href="contact.html" class="nav-link-custom fw-semibold">Contact</a></li>
     </ul>
-    <div class="mt-4 pt-3 border-top d-flex gap-2">
-      <a href="login.html" class="btn-custom-outline w-50 text-center">Login</a>
-      <a href="signup.html" class="btn-custom-primary w-50 text-center">Sign Up</a>
+    <div class="mt-auto pt-3 border-top d-flex justify-content-center align-items-center gap-3">
+      <button class="icon-btn theme-toggle-btn" aria-label="Toggle Dark/Light Mode">
+        <i class="fas fa-moon"></i>
+      </button>
+      <button class="icon-btn rtl-toggle-btn" aria-label="Toggle RTL Layout" title="Toggle RTL / LTR Layout" style="font-weight: 700; font-size: 0.75rem; font-family: var(--font-heading);">RTL</button>
+      <a href="signup.html" class="icon-btn" title="Sign Up / Register">
+        <i class="fas fa-user-plus"></i>
+      </a>
     </div>
   </div>
 
@@ -129,9 +124,11 @@
       <div class="row g-4 mb-5">
         <!-- Col 1: Store Overview -->
         <div class="col-12 col-md-6 col-lg-4">
-          <a href="index.html" class="brand-logo text-white mb-3 d-inline-flex align-items-center gap-2" style="font-size: 1.5rem; text-decoration: none;">
-            <i class="fas fa-pen-nib text-warning"></i> <span>PaperCraft</span>
-          </a>
+          <h5 class="footer-title">
+            <a href="index.html" class="brand-logo text-white d-inline-flex align-items-center gap-2" style="font-size: 1.5rem; text-decoration: none; line-height: 1.2;">
+              <i class="fas fa-pen-nib text-warning"></i> <span>PaperCraft</span>
+            </a>
+          </h5>
           <p class="small text-light mb-3">
             Your premier destination for high-grade stationery, academic school supplies, fine art materials, and wholesale corporate desk accessories.
           </p>

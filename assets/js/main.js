@@ -27,6 +27,50 @@ document.addEventListener('DOMContentLoaded', () => {
   if (drawerClose) drawerClose.addEventListener('click', closeDrawer);
   if (drawerOverlay) drawerOverlay.addEventListener('click', closeDrawer);
 
+  // --- Highlight Active Link in Mobile Drawer ---
+  if (mobileDrawer) {
+    const currentPath = window.location.pathname.split('/').pop() || 'index.html';
+    const drawerLinks = mobileDrawer.querySelectorAll('.nav-link-custom:not(.drawer-dropdown-toggle)');
+    drawerLinks.forEach(link => {
+      if (link.getAttribute('href') === currentPath) {
+        link.classList.add('active');
+        // Automatically expand the parent submenu on load
+        const parentSubmenu = link.closest('.drawer-submenu');
+        if (parentSubmenu) {
+          parentSubmenu.style.display = 'block';
+          const toggle = parentSubmenu.previousElementSibling;
+          if (toggle) {
+            const chevron = toggle.querySelector('.fa-chevron-down');
+            if (chevron) chevron.style.transform = 'rotate(180deg)';
+          }
+        }
+      } else {
+        link.classList.remove('active');
+      }
+    });
+  }
+
+  // --- Mobile Drawer Dropdown Toggles ---
+  const drawerToggles = document.querySelectorAll('.drawer-dropdown-toggle');
+  drawerToggles.forEach(toggle => {
+    toggle.addEventListener('click', (e) => {
+      e.preventDefault();
+      const submenu = toggle.nextElementSibling;
+      const chevron = toggle.querySelector('.fa-chevron-down');
+      
+      if (submenu) {
+        const isCollapsed = window.getComputedStyle(submenu).display === 'none';
+        if (isCollapsed) {
+          submenu.style.display = 'block';
+          if (chevron) chevron.style.transform = 'rotate(180deg)';
+        } else {
+          submenu.style.display = 'none';
+          if (chevron) chevron.style.transform = '';
+        }
+      }
+    });
+  });
+
   // --- Cart & Wishlist State ---
   let cartCount = parseInt(localStorage.getItem('cart_count') || '3');
   let wishlistCount = parseInt(localStorage.getItem('wishlist_count') || '5');
