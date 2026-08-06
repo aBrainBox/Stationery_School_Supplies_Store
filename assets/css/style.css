@@ -55,22 +55,59 @@
 /* Base Reset & Typography */
 body {
   font-family: var(--font-body);
+  font-weight: 400;
   color: var(--text-primary);
   background-color: var(--bg-main);
   overflow-x: hidden;
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
+/* Headings (Strictly below 600 weight) */
 h1,
 h2,
 h3,
 h4,
 h5,
-h6 {
+h6,
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6,
+.display-1,
+.display-2,
+.display-3,
+.display-4,
+.display-5,
+.display-6,
+.footer-title {
   font-family: var(--font-heading);
-  font-weight: 700;
+  font-weight: 550 !important;
   color: var(--text-primary);
   line-height: 1.25;
+}
+
+/* Subheadings & Emphasized Text (Between 400-550 weight) */
+.fw-bold,
+.fw-bolder,
+strong,
+b {
+  font-weight: 550 !important;
+}
+
+.fw-semibold,
+.fw-medium,
+.subheading,
+.section-tag,
+.nav-link-custom {
+  font-weight: 500 !important;
+}
+
+p,
+.lead {
+  font-weight: 400;
+  line-height: 1.6;
 }
 
 a {
@@ -118,7 +155,7 @@ img {
 
 .brand-logo {
   font-family: var(--font-heading);
-  font-weight: 800;
+  font-weight: 550;
   font-size: 1.6rem;
   color: var(--primary);
   display: flex;
@@ -1164,54 +1201,33 @@ a.social-icon:hover {
   text-transform: uppercase;
 }
 
-/* Redesigned Authentication Social Buttons */
-.auth-social-btn-redesign {
-  width: 100%;
-  min-height: 48px;
-  padding: 10px 20px;
-  border-radius: var(--radius-md);
+/* Circular Authentication Social Buttons */
+.auth-social-circle-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
   border: 1px solid var(--border-color);
   background-color: var(--surface);
   color: var(--text-primary);
-  font-weight: 600;
-  font-size: 0.92rem;
-  display: flex;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 12px;
   transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
   cursor: pointer;
   box-shadow: var(--shadow-sm);
   text-decoration: none;
 }
 
-.auth-social-btn-redesign:hover {
+.auth-social-circle-btn:hover {
   background-color: var(--surface-alt);
   border-color: var(--primary);
   transform: translateY(-2px);
   box-shadow: var(--shadow-md);
-  color: var(--text-primary);
 }
 
-.auth-social-icon-wrapper {
-  width: 24px;
-  height: 24px;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  flex-shrink: 0;
-}
-
-.auth-social-icon-wrapper i,
-.auth-social-icon-wrapper svg {
-  margin: 0 !important;
-  padding: 0 !important;
-  width: 20px;
-  height: 20px;
-}
-
-.auth-social-btn-redesign svg[fill="currentColor"],
-.auth-social-btn-redesign i {
+.auth-social-circle-btn svg[fill="currentColor"],
+.auth-social-circle-btn svg[fill="currentColor"] path,
+.auth-social-circle-btn i {
   color: var(--text-primary);
   fill: currentColor;
 }
@@ -1505,6 +1521,7 @@ a.social-icon:hover {
   font-size: 1.1rem;
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   text-decoration: none;
+  margin: 4px 6px !important;
 }
 
 .contact-social-btn i {
@@ -1525,6 +1542,20 @@ a.social-icon:hover {
 .contact-social-btn.linkedin:hover { background-color: #0A66C2 !important; border-color: #0A66C2 !important; }
 .contact-social-btn.pinterest:hover { background-color: #E60023 !important; border-color: #E60023 !important; }
 .contact-social-btn.whatsapp:hover { background-color: #25D366 !important; border-color: #25D366 !important; }
+
+/* Bottom Footer Links Generous Spacing */
+.footer-custom .border-top a,
+footer .border-top a {
+  margin-left: 14px !important;
+  margin-right: 14px !important;
+  display: inline-block;
+  transition: var(--transition);
+}
+
+.footer-custom .border-top a:hover,
+footer .border-top a:hover {
+  color: #38BDF8 !important;
+}
 
 /* ==========================================================================
    Shop Control Bar Single-Line Horizontal Alignment
@@ -1676,6 +1707,11 @@ a.social-icon:hover {
 }
 
 .custom-accordion .accordion-button {
+  width: 100% !important;
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  text-align: left !important;
   background-color: var(--surface) !important;
   color: var(--text-primary) !important;
   font-family: var(--font-heading);
@@ -1720,4 +1756,12 @@ a.social-icon:hover {
   font-size: 0.95rem;
   line-height: 1.6;
   background-color: var(--surface);
+}
+
+.accordion-collapse:not(.show) {
+  display: none !important;
+}
+
+.accordion-collapse.show {
+  display: block !important;
 }

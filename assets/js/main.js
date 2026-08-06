@@ -71,6 +71,32 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  // --- Accordion Dropdown Handler (Clicking Question / Chevron toggles Answer) ---
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('.accordion-button[data-bs-toggle="collapse"]');
+    if (!btn) return;
+    
+    e.preventDefault();
+    const targetId = btn.getAttribute('data-bs-target');
+    const targetCollapse = targetId ? document.querySelector(targetId) : null;
+
+    if (targetCollapse) {
+      const isCurrentlyOpen = targetCollapse.classList.contains('show') || targetCollapse.style.display === 'block';
+
+      if (isCurrentlyOpen) {
+        targetCollapse.classList.remove('show');
+        targetCollapse.style.display = 'none';
+        btn.classList.add('collapsed');
+        btn.setAttribute('aria-expanded', 'false');
+      } else {
+        targetCollapse.classList.add('show');
+        targetCollapse.style.display = 'block';
+        btn.classList.remove('collapsed');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    }
+  });
+
   // --- Cart & Wishlist State ---
   let cartCount = parseInt(localStorage.getItem('cart_count') || '3');
   let wishlistCount = parseInt(localStorage.getItem('wishlist_count') || '5');

@@ -208,13 +208,13 @@
   box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.45);
 }
 
-[data-theme="dark"] .auth-social-btn-redesign {
+[data-theme="dark"] .auth-social-circle-btn {
   background-color: var(--surface);
   border-color: var(--border-color);
   color: var(--text-primary);
 }
 
-[data-theme="dark"] .auth-social-btn-redesign:hover {
+[data-theme="dark"] .auth-social-circle-btn:hover {
   background-color: var(--surface-alt);
   border-color: var(--primary);
   color: var(--text-primary);
