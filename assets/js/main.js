@@ -34,16 +34,6 @@ document.addEventListener('DOMContentLoaded', () => {
     drawerLinks.forEach(link => {
       if (link.getAttribute('href') === currentPath) {
         link.classList.add('active');
-        // Automatically expand the parent submenu on load
-        const parentSubmenu = link.closest('.drawer-submenu');
-        if (parentSubmenu) {
-          parentSubmenu.style.display = 'block';
-          const toggle = parentSubmenu.previousElementSibling;
-          if (toggle) {
-            const chevron = toggle.querySelector('.fa-chevron-down');
-            if (chevron) chevron.style.transform = 'rotate(180deg)';
-          }
-        }
       } else {
         link.classList.remove('active');
       }

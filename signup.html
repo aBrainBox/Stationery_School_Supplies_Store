@@ -48,7 +48,7 @@
           <p class="text-secondary small mb-0">Unlock student discounts, fast checkout & wishlist sync.</p>
         </div>
 
-        <form onsubmit="event.preventDefault(); window.location.href='index.html';">
+        <form onsubmit="event.preventDefault(); if (document.getElementById('password').value !== document.getElementById('confirmPassword').value) { alert('Passwords do not match!'); return false; } window.location.href='index.html';">
           <div class="mb-3">
             <label class="form-label small fw-semibold">Account Type</label>
             <div class="input-group">
@@ -82,7 +82,20 @@
             <div class="password-input-wrapper">
               <div class="input-group">
                 <span class="input-group-text bg-transparent border-end-0"><i class="fas fa-lock text-muted"></i></span>
-                <input type="password" class="form-control border-start-0 pe-5 ps-0" placeholder="Min. 8 characters" required>
+                <input type="password" id="password" class="form-control border-start-0 pe-5 ps-0" placeholder="Min. 8 characters" required>
+              </div>
+              <button type="button" class="password-toggle-btn" aria-label="Toggle Password Visibility">
+                <i class="fas fa-eye"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label small fw-semibold">Confirm Password</label>
+            <div class="password-input-wrapper">
+              <div class="input-group">
+                <span class="input-group-text bg-transparent border-end-0"><i class="fas fa-lock text-muted"></i></span>
+                <input type="password" id="confirmPassword" class="form-control border-start-0 pe-5 ps-0" placeholder="Repeat your password" required>
               </div>
               <button type="button" class="password-toggle-btn" aria-label="Toggle Password Visibility">
                 <i class="fas fa-eye"></i>

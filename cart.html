@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,30 +12,59 @@
   <link rel="stylesheet" href="assets/css/animations.css">
   <script src="assets/js/theme-toggle.js"></script>
 </head>
+
 <body>
 
   <header class="navbar-custom">
     <div class="container d-flex justify-content-between align-items-center">
-      <a href="index.html" class="brand-logo"><i class="fas fa-pen-nib"></i> <span>PaperCraft</span></a>
+      <!-- Brand Logo -->
+      <a href="index.html" class="brand-logo">
+        <i class="fas fa-pen-nib"></i>
+        <span>PaperCraft</span>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
       <nav class="d-none d-lg-flex align-items-center gap-1">
         <div class="nav-dropdown">
           <a href="index.html" class="nav-link-custom">
             Home <i class="fas fa-chevron-down ms-1" style="font-size: 0.75rem;"></i>
           </a>
           <ul class="nav-dropdown-menu">
-            <li><a href="index.html" class="nav-dropdown-item"><i class="fas fa-store text-primary"></i> Home 1 (Retail)</a></li>
-            <li><a href="home-2.html" class="nav-dropdown-item"><i class="fas fa-building text-teal"></i> Home 2 (B2B & Office)</a></li>
+            <li><a href="index.html" class="nav-dropdown-item"><i class="fas fa-store text-primary"></i> Home 1
+                (Retail)</a></li>
+            <li><a href="home-2.html" class="nav-dropdown-item"><i class="fas fa-building text-teal"></i> Home 2 (B2B &
+                Office)</a></li>
           </ul>
         </div>
         <a href="shop.html" class="nav-link-custom">Shop</a>
-        <a href="cart.html" class="nav-link-custom active">Shopping Cart</a>
-        <a href="checkout.html" class="nav-link-custom">Checkout</a>
+        <a href="office-supplies.html" class="nav-link-custom">Office</a>
+        <a href="back-to-school.html" class="nav-link-custom">Back to School</a>
+        <a href="bulk-orders.html" class="nav-link-custom">Bulk Orders</a>
+        <a href="blog.html" class="nav-link-custom">Blog</a>
+        <a href="contact.html" class="nav-link-custom">Contact</a>
       </nav>
+
+      <!-- Header Action Icons -->
       <div class="nav-actions">
-        <button class="icon-btn theme-toggle-btn"><i class="fas fa-moon"></i></button>
-        <button class="icon-btn rtl-toggle-btn" aria-label="Toggle RTL Layout" title="Toggle RTL / LTR Layout" style="font-weight: 700; font-size: 0.75rem; font-family: var(--font-heading);">RTL</button>
-        <a href="wishlist.html" class="icon-btn"><i class="far fa-heart"></i><span class="badge-count wishlist-badge-count">5</span></a>
-        <a href="signup.html" class="icon-btn" title="Sign Up / Register"><i class="fas fa-user-plus"></i></a>
+        <button class="icon-btn theme-toggle-btn" aria-label="Toggle Dark/Light Mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="icon-btn rtl-toggle-btn" aria-label="Toggle RTL Layout" title="Toggle RTL / LTR Layout"
+          style="font-weight: 700; font-size: 0.75rem; font-family: var(--font-heading);">RTL</button>
+        <a href="wishlist.html" class="icon-btn" title="Saved Items">
+          <i class="far fa-heart"></i>
+          <span class="badge-count wishlist-badge-count">5</span>
+        </a>
+        <a href="cart.html" class="icon-btn active" title="Shopping Cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="badge-count cart-badge-count">2</span>
+        </a>
+        <a href="signup.html" class="icon-btn" title="Sign Up / Register">
+          <i class="fas fa-user-plus"></i>
+        </a>
+        <button class="icon-btn mobile-menu-toggle d-lg-none" aria-label="Open Mobile Menu">
+          <i class="fas fa-bars"></i>
+        </button>
       </div>
     </div>
   </header>
@@ -50,12 +80,16 @@
     </div>
     <ul class="list-unstyled d-flex flex-column gap-2">
       <li class="drawer-dropdown">
-        <a href="#" class="nav-link-custom fw-semibold drawer-dropdown-toggle d-flex align-items-center justify-content-between w-100">
-          <span>Home</span> <i class="fas fa-chevron-down" style="font-size: 0.8rem; transition: transform 0.3s ease;"></i>
+        <a href="#"
+          class="nav-link-custom fw-semibold drawer-dropdown-toggle d-flex align-items-center justify-content-between w-100">
+          <span>Home</span> <i class="fas fa-chevron-down"
+            style="font-size: 0.8rem; transition: transform 0.3s ease;"></i>
         </a>
         <ul class="drawer-submenu list-unstyled ps-3 mt-1" style="display: none;">
-          <li><a href="index.html" class="nav-link-custom py-1 w-100"><i class="fas fa-store me-2 text-primary" style="font-size: 0.85rem;"></i> Home 1 (Retail)</a></li>
-          <li><a href="home-2.html" class="nav-link-custom py-1 w-100"><i class="fas fa-building me-2 text-teal" style="font-size: 0.85rem;"></i> Home 2 (B2B & Office)</a></li>
+          <li><a href="index.html" class="nav-link-custom py-1 w-100"><i class="fas fa-store me-2 text-primary"
+                style="font-size: 0.85rem;"></i> Home 1 (Retail)</a></li>
+          <li><a href="home-2.html" class="nav-link-custom py-1 w-100"><i class="fas fa-building me-2 text-teal"
+                style="font-size: 0.85rem;"></i> Home 2 (B2B & Office)</a></li>
         </ul>
       </li>
       <li><a href="shop.html" class="nav-link-custom fw-semibold">Shop</a></li>
@@ -69,7 +103,8 @@
       <button class="icon-btn theme-toggle-btn" aria-label="Toggle Dark/Light Mode">
         <i class="fas fa-moon"></i>
       </button>
-      <button class="icon-btn rtl-toggle-btn" aria-label="Toggle RTL Layout" title="Toggle RTL / LTR Layout" style="font-weight: 700; font-size: 0.75rem; font-family: var(--font-heading);">RTL</button>
+      <button class="icon-btn rtl-toggle-btn" aria-label="Toggle RTL Layout" title="Toggle RTL / LTR Layout"
+        style="font-weight: 700; font-size: 0.75rem; font-family: var(--font-heading);">RTL</button>
       <a href="signup.html" class="icon-btn" title="Sign Up / Register">
         <i class="fas fa-user-plus"></i>
       </a>
@@ -100,58 +135,75 @@
                 </tr>
               </thead>
               <tbody>
-                <tr>
-                  <td>
-                    <div class="d-flex align-items-center gap-3">
-                      <img src="https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?q=80&w=150&auto=format&fit=crop" class="rounded-2" style="width: 60px; height: 60px; object-fit: cover;">
-                      <div>
-                        <strong class="d-block">Executive Fine Point Gel Pens 12-Pack</strong>
-                        <small class="text-secondary">Pack of 12 (Assorted Ink)</small>
-                      </div>
-                    </div>
-                  </td>
-                  <td><span class="fw-bold text-primary">$14.99</span></td>
-                  <td>
-                    <div class="qty-selector d-flex align-items-center border rounded-3 overflow-hidden bg-white" style="width: 100px;">
-                      <button class="btn btn-sm btn-light qty-minus px-2">-</button>
-                      <input type="number" class="form-control form-control-sm text-center border-0 qty-input" value="2" style="width: 40px;">
-                      <button class="btn btn-sm btn-light qty-plus px-2">+</button>
-                    </div>
-                  </td>
-                  <td><span class="fw-bold text-primary">$29.98</span></td>
-                  <td class="text-center"><button class="btn btn-sm text-danger border-0 bg-transparent" onclick="this.closest('tr').remove()"><i class="fas fa-trash"></i></button></td>
-                </tr>
+            <tr>
+              <td>
+                <div class="d-flex align-items-center" style="gap: 16px;">
+                  <img
+                    src="https://images.unsplash.com/photo-1517842645767-c639042777db?q=80&w=150&auto=format&fit=crop"
+                    class="rounded-2 flex-shrink-0" style="width: 44px; height: 44px; object-fit: cover;">
+                  <div>
+                    <strong class="d-block">Executive Fine Point Gel Pens 12-Pack</strong>
+                    <small class="text-secondary">Pack of 12 (Assorted Ink)</small>
+                  </div>
+                </div>
+              </td>
+              <td><span class="fw-bold text-primary unit-price">$14.99</span></td>
+              <td>
+                <div class="qty-selector d-flex align-items-center border rounded-3 overflow-hidden"
+                  style="width: 90px; height: 32px; background-color: var(--surface) !important; border-color: var(--border-color) !important;">
+                  <button class="btn qty-minus h-100 border-0 d-flex align-items-center justify-content-center"
+                    style="width: 30px; font-size: 1rem; padding: 0; background-color: var(--surface-alt) !important; color: var(--text-primary);">-</button>
+                  <input type="text" class="qty-input text-center fw-bold border-0" value="2"
+                    style="width: 30px; height: 100%; padding: 0; margin: 0; background: transparent; font-size: 0.95rem; color: var(--text-primary); pointer-events: none;" readonly>
+                  <button class="btn qty-plus h-100 border-0 d-flex align-items-center justify-content-center"
+                    style="width: 30px; font-size: 1rem; padding: 0; background-color: var(--surface-alt) !important; color: var(--text-primary);">+</button>
+                </div>
+              </td>
+              <td><span class="fw-bold text-primary subtotal-val">$29.98</span></td>
+              <td class="text-center"><button class="btn delete-btn"
+                  onclick="this.closest('tr').remove(); updateCartTotals();"><i class="fas fa-trash"></i></button></td>
+            </tr>
 
-                <tr>
-                  <td>
-                    <div class="d-flex align-items-center gap-3">
-                      <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?q=80&w=150&auto=format&fit=crop" class="rounded-2" style="width: 60px; height: 60px; object-fit: cover;">
-                      <div>
-                        <strong class="d-block">Classic A5 Hardcover Dotted Journal</strong>
-                        <small class="text-secondary">120gsm Archival Paper</small>
-                      </div>
-                    </div>
-                  </td>
-                  <td><span class="fw-bold text-primary">$18.50</span></td>
-                  <td>
-                    <div class="qty-selector d-flex align-items-center border rounded-3 overflow-hidden bg-white" style="width: 100px;">
-                      <button class="btn btn-sm btn-light qty-minus px-2">-</button>
-                      <input type="number" class="form-control form-control-sm text-center border-0 qty-input" value="1" style="width: 40px;">
-                      <button class="btn btn-sm btn-light qty-plus px-2">+</button>
-                    </div>
-                  </td>
-                  <td><span class="fw-bold text-primary">$18.50</span></td>
-                  <td class="text-center"><button class="btn btn-sm text-danger border-0 bg-transparent" onclick="this.closest('tr').remove()"><i class="fas fa-trash"></i></button></td>
-                </tr>
-              </tbody>
+            <tr>
+              <td>
+                <div class="d-flex align-items-center" style="gap: 16px;">
+                  <img
+                    src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?q=80&w=150&auto=format&fit=crop"
+                    class="rounded-2 flex-shrink-0" style="width: 44px; height: 44px; object-fit: cover;">
+                  <div>
+                    <strong class="d-block">Classic A5 Hardcover Dotted Journal</strong>
+                    <small class="text-secondary">120gsm Archival Paper</small>
+                  </div>
+                </div>
+              </td>
+              <td><span class="fw-bold text-primary unit-price">$18.50</span></td>
+              <td>
+                <div class="qty-selector d-flex align-items-center border rounded-3 overflow-hidden"
+                  style="width: 90px; height: 32px; background-color: var(--surface) !important; border-color: var(--border-color) !important;">
+                  <button class="btn qty-minus h-100 border-0 d-flex align-items-center justify-content-center"
+                    style="width: 30px; font-size: 1rem; padding: 0; background-color: var(--surface-alt) !important; color: var(--text-primary);">-</button>
+                  <input type="text" class="qty-input text-center fw-bold border-0" value="1"
+                    style="width: 30px; height: 100%; padding: 0; margin: 0; background: transparent; font-size: 0.95rem; color: var(--text-primary); pointer-events: none;" readonly>
+                  <button class="btn qty-plus h-100 border-0 d-flex align-items-center justify-content-center"
+                    style="width: 30px; font-size: 1rem; padding: 0; background-color: var(--surface-alt) !important; color: var(--text-primary);">+</button>
+                </div>
+              </td>
+              <td><span class="fw-bold text-primary subtotal-val">$18.50</span></td>
+              <td class="text-center"><button class="btn delete-btn"
+                  onclick="this.closest('tr').remove(); updateCartTotals();"><i class="fas fa-trash"></i></button></td>
+            </tr>
+          </tbody>
             </table>
           </div>
 
           <!-- Coupon Input -->
-          <div class="p-3 bg-white rounded-3 border mt-3 d-flex flex-column flex-sm-row justify-content-between align-items-center gap-3" style="background-color: var(--surface);">
+          <div
+            class="p-3 bg-white rounded-3 border mt-3 d-flex flex-column flex-sm-row justify-content-between align-items-center gap-3"
+            style="background-color: var(--surface);">
             <div class="input-group" style="max-width: 340px;">
               <input type="text" class="form-control" placeholder="Promo code (e.g. SCHOOL2026)">
-              <button class="btn-custom-secondary" type="button" onclick="alert('Promo Code SCHOOL2026 Applied! 10% Discount subtracted.')">Apply</button>
+              <button class="btn-custom-secondary" type="button"
+                onclick="alert('Promo Code SCHOOL2026 Applied! 10% Discount subtracted.')">Apply</button>
             </div>
             <a href="shop.html" class="btn-custom-outline">Continue Shopping &rarr;</a>
           </div>
@@ -163,19 +215,19 @@
             <h5 class="fw-bold mb-3 border-bottom pb-2">Order Summary</h5>
             <div class="d-flex justify-content-between mb-2">
               <span class="text-secondary">Subtotal:</span>
-              <span class="fw-bold">$48.48</span>
+              <span class="fw-bold" id="summary-subtotal">$48.48</span>
             </div>
             <div class="d-flex justify-content-between mb-2">
               <span class="text-secondary">Estimated Shipping:</span>
-              <span class="text-success fw-bold">FREE (Over $49 Offer)</span>
+              <span class="text-success fw-bold" id="summary-shipping">FREE (Over $49 Offer)</span>
             </div>
             <div class="d-flex justify-content-between mb-3">
               <span class="text-secondary">Estimated Tax:</span>
-              <span>$3.88</span>
+              <span class="fw-bold" id="summary-tax">$3.88</span>
             </div>
             <div class="d-flex justify-content-between pt-3 border-top mb-4">
               <strong class="fs-5">Grand Total:</strong>
-              <strong class="fs-4 text-primary" style="font-family: var(--font-price);">$52.36</strong>
+              <strong class="fs-4 text-primary" style="font-family: var(--font-price);" id="summary-total">$52.36</strong>
             </div>
 
             <a href="checkout.html" class="btn-custom-primary btn-lg w-100 text-center justify-content-center">
@@ -195,16 +247,21 @@
         <!-- Col 1: Store Overview -->
         <div class="col-12 col-md-6 col-lg-4">
           <h5 class="footer-title">
-            <a href="index.html" class="brand-logo text-white d-inline-flex align-items-center gap-2" style="font-size: 1.5rem; text-decoration: none; line-height: 1.2;">
+            <a href="index.html" class="brand-logo text-white d-inline-flex align-items-center gap-2"
+              style="font-size: 1.5rem; text-decoration: none; line-height: 1.2;">
               <i class="fas fa-pen-nib text-warning"></i> <span>PaperCraft</span>
             </a>
           </h5>
           <p class="small text-light mb-3">
-            Your premier destination for high-grade stationery, academic school supplies, fine art materials, and wholesale corporate desk accessories.
+            Your premier destination for high-grade stationery, academic school supplies, fine art materials, and
+            wholesale corporate desk accessories.
           </p>
-          <div class="small mb-2 text-light"><i class="fas fa-map-marker-alt text-primary me-2"></i> 742 Evergreen Terrace, Academic Plaza, NY 10001</div>
-          <div class="small mb-2 text-light"><i class="fas fa-phone-alt text-primary me-2"></i> +1 (800) 555-PAPER / +1 (800) 555-7273</div>
-          <div class="small text-light"><i class="fas fa-envelope text-primary me-2"></i> support@papercraft-supplies.com</div>
+          <div class="small mb-2 text-light"><i class="fas fa-map-marker-alt text-primary me-2"></i> 742 Evergreen
+            Terrace, Academic Plaza, NY 10001</div>
+          <div class="small mb-2 text-light"><i class="fas fa-phone-alt text-primary me-2"></i> +1 (800) 555-PAPER / +1
+            (800) 555-7273</div>
+          <div class="small text-light"><i class="fas fa-envelope text-primary me-2"></i>
+            support@papercraft-supplies.com</div>
         </div>
 
         <!-- Col 2: Product Categories -->
@@ -256,7 +313,8 @@
         <div class="col-md-6 small text-secondary">
           &copy; 2026 PaperCraft Stationery Store. All rights reserved.
         </div>
-        <div class="col-md-6 text-md-end small text-secondary mt-2 mt-md-0 d-flex flex-wrap justify-content-center justify-content-md-end gap-4">
+        <div
+          class="col-md-6 text-md-end small text-secondary mt-2 mt-md-0 d-flex flex-wrap justify-content-center justify-content-md-end gap-4">
           <a href="faq.html" class="text-secondary text-decoration-none">Privacy Policy</a>
           <a href="faq.html" class="text-secondary text-decoration-none">Terms of Service</a>
           <a href="faq.html" class="text-secondary text-decoration-none">Accessibility Statement</a>
@@ -265,5 +323,107 @@
     </div>
   </footer>
   <script src="assets/js/main.js"></script>
+  <script>
+    function updateCartTotals() {
+      const rows = document.querySelectorAll('.custom-table tbody tr');
+      let subtotalSum = 0;
+
+      rows.forEach(row => {
+        const priceText = row.querySelector('.unit-price').textContent;
+        const unitPrice = parseFloat(priceText.replace('$', '')) || 0;
+        const qtyInput = row.querySelector('.qty-input');
+        const qty = parseInt(qtyInput.value) || 0;
+        
+        const rowSubtotal = unitPrice * qty;
+        subtotalSum += rowSubtotal;
+
+        // Update row subtotal cell
+        row.querySelector('.subtotal-val').textContent = `$${rowSubtotal.toFixed(2)}`;
+      });
+
+      const summarySubtotal = document.getElementById('summary-subtotal');
+      const summaryShipping = document.getElementById('summary-shipping');
+      const summaryTax = document.getElementById('summary-tax');
+      const summaryTotal = document.getElementById('summary-total');
+
+      if (rows.length === 0) {
+        // Empty cart state
+        const tableContainer = document.querySelector('.table-responsive');
+        tableContainer.innerHTML = `
+          <div class="text-center py-5">
+            <i class="fas fa-shopping-cart text-muted mb-3" style="font-size: 3rem; opacity: 0.3;"></i>
+            <h5 class="fw-bold">Your cart is empty</h5>
+            <p class="text-secondary small">Browse our shop to add items to your cart.</p>
+            <a href="shop.html" class="btn-custom-primary mt-2 d-inline-block text-decoration-none">Go to Shop</a>
+          </div>
+        `;
+        summarySubtotal.textContent = '$0.00';
+        summaryShipping.textContent = '$0.00';
+        summaryShipping.className = 'fw-bold text-secondary';
+        summaryTax.textContent = '$0.00';
+        summaryTotal.textContent = '$0.00';
+        
+        // Update cart count badge
+        localStorage.setItem('cart_count', 0);
+        const cartBadges = document.querySelectorAll('.cart-badge-count');
+        cartBadges.forEach(badge => badge.textContent = 0);
+        return;
+      }
+
+      summarySubtotal.textContent = `$${subtotalSum.toFixed(2)}`;
+
+      // Shipping calculation
+      let shipping = 0;
+      if (subtotalSum >= 49.00) {
+        summaryShipping.textContent = 'FREE (Over $49 Offer)';
+        summaryShipping.className = 'text-success fw-bold';
+      } else {
+        shipping = 5.99;
+        summaryShipping.textContent = `$${shipping.toFixed(2)}`;
+        summaryShipping.className = 'fw-bold text-secondary';
+      }
+
+      // Tax calculation (8%)
+      const tax = subtotalSum * 0.08;
+      summaryTax.textContent = `$${tax.toFixed(2)}`;
+
+      // Grand total calculation
+      const grandTotal = subtotalSum + shipping + tax;
+      summaryTotal.textContent = `$${grandTotal.toFixed(2)}`;
+
+      // Update cart count badge based on total items
+      let totalItems = 0;
+      rows.forEach(row => {
+        const qtyInput = row.querySelector('.qty-input');
+        totalItems += parseInt(qtyInput.value) || 0;
+      });
+      localStorage.setItem('cart_count', totalItems);
+      const cartBadges = document.querySelectorAll('.cart-badge-count');
+      cartBadges.forEach(badge => badge.textContent = totalItems);
+    }
+
+    // Attach change event listeners to quantity inputs
+    document.addEventListener('DOMContentLoaded', () => {
+      setTimeout(() => {
+        const qtyInputs = document.querySelectorAll('.qty-input');
+        const qtyButtons = document.querySelectorAll('.qty-minus, .qty-plus');
+        
+        qtyInputs.forEach(input => {
+          input.addEventListener('change', updateCartTotals);
+          input.addEventListener('input', updateCartTotals);
+        });
+
+        qtyButtons.forEach(btn => {
+          btn.addEventListener('click', () => {
+            setTimeout(updateCartTotals, 50);
+          });
+        });
+
+        // Initialize calculations once on load
+        updateCartTotals();
+      }, 100);
+    });
+  </script>
 </body>
+
 </html>

@@ -74,12 +74,13 @@
   color: var(--primary);
 }
 
+[data-theme="dark"] .card,
 [data-theme="dark"] .product-card,
 [data-theme="dark"] .category-card,
 [data-theme="dark"] .glass-card,
 [data-theme="dark"] .glass-banner {
-  background-color: var(--surface);
-  border-color: var(--border-color);
+  background-color: var(--surface) !important;
+  border-color: var(--border-color) !important;
 }
 
 [data-theme="dark"] .product-thumb {
@@ -115,7 +116,8 @@
   color: #0F172A;
 }
 
-[data-theme="dark"] .breadcrumb-banner {
+[data-theme="dark"] .breadcrumb-banner,
+[data-theme="dark"] .campaign-hero {
   background: linear-gradient(135deg, rgba(56, 189, 248, 0.12), rgba(45, 212, 191, 0.12));
   border-bottom-color: var(--border-color);
 }
@@ -143,6 +145,11 @@
   box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.25);
   background-color: var(--surface);
   color: var(--text-primary);
+}
+
+[data-theme="dark"] input::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  cursor: pointer;
 }
 
 [data-theme="dark"] .form-control::placeholder {
@@ -227,4 +234,103 @@
 [data-theme="dark"] .auth-nav-tab.active {
   background-color: var(--surface);
   color: var(--primary);
+}
+
+/* Dark Mode Override for Footer */
+[data-theme="dark"] .footer-custom {
+  background-color: #0F172A;
+  color: #CBD5E1;
+  border-top-color: var(--primary);
+  box-shadow: none;
+}
+
+[data-theme="dark"] .footer-custom .brand-logo,
+[data-theme="dark"] .footer-custom .brand-logo.text-white {
+  color: var(--primary) !important;
+}
+
+[data-theme="dark"] .footer-custom .brand-logo i {
+  color: var(--accent) !important;
+}
+
+[data-theme="dark"] .footer-title {
+  color: #FFFFFF !important;
+}
+
+[data-theme="dark"] .footer-links a {
+  color: #CBD5E1;
+}
+
+[data-theme="dark"] .footer-links a:hover {
+  color: #38BDF8;
+}
+
+[data-theme="dark"] .footer-custom .text-light {
+  color: #CBD5E1 !important;
+}
+
+[data-theme="dark"] .footer-custom .border-secondary {
+  border-color: #334155 !important;
+}
+
+[data-theme="dark"] .social-icons a,
+[data-theme="dark"] a.social-icon {
+  background-color: var(--surface-alt);
+  color: var(--text-primary) !important;
+  border-color: var(--border-color);
+}
+
+[data-theme="dark"] .social-icons a:hover,
+[data-theme="dark"] a.social-icon:hover {
+  background-color: var(--primary);
+  color: #0F172A !important;
+  border-color: var(--primary);
+}
+
+[data-theme="dark"] .brand-card {
+  background-color: var(--surface);
+  border-color: var(--border-color);
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .brand-card:hover {
+  border-color: var(--primary) !important;
+  box-shadow: 0 12px 28px -6px rgba(56, 189, 248, 0.35);
+}
+
+[data-theme="dark"] .btn-filter-reset {
+  background-color: var(--surface-alt);
+  color: var(--text-secondary);
+  border-color: var(--border-color);
+}
+
+[data-theme="dark"] .btn-filter-reset:hover {
+  background-color: rgba(248, 113, 113, 0.18);
+  color: #F87171 !important;
+  border-color: rgba(248, 113, 113, 0.4);
+}
+
+/* Global card & dark text color fixes for dark mode */
+[data-theme="dark"] .card {
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .text-dark,
+[data-theme="dark"] a.text-dark {
+  color: var(--text-primary) !important;
+}
+
+/* Wishlist/Cart Delete Buttons Dark Mode Styles */
+[data-theme="dark"] .delete-wishlist-btn,
+[data-theme="dark"] .delete-btn {
+  background-color: rgba(248, 113, 113, 0.18) !important;
+  border-color: rgba(248, 113, 113, 0.3) !important;
+  color: #F87171 !important;
+}
+
+[data-theme="dark"] .delete-wishlist-btn:hover,
+[data-theme="dark"] .delete-btn:hover {
+  background-color: #EF4444 !important;
+  color: #FFFFFF !important;
+  border-color: #EF4444 !important;
 }
