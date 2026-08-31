@@ -310,6 +310,47 @@
   border-color: rgba(248, 113, 113, 0.4);
 }
 
+/* Dark Mode High-Contrast Filter Sidebar & Search Box */
+[data-theme="dark"] .filter-sidebar {
+  background-color: #0F172A !important;
+  border-color: #334155 !important;
+}
+
+[data-theme="dark"] .filter-sidebar h5,
+[data-theme="dark"] .filter-sidebar h6 {
+  color: #F8FAFC !important;
+}
+
+[data-theme="dark"] .filter-sidebar label {
+  color: #E2E8F0 !important;
+}
+
+[data-theme="dark"] .filter-sidebar label:hover {
+  color: #38BDF8 !important;
+}
+
+[data-theme="dark"] .filter-sidebar .badge {
+  background-color: #1E293B !important;
+  color: #F1F5F9 !important;
+  border-color: #334155 !important;
+}
+
+[data-theme="dark"] .filter-sidebar .form-control {
+  background-color: #1E293B !important;
+  color: #F8FAFC !important;
+  border-color: #334155 !important;
+}
+
+[data-theme="dark"] .filter-sidebar .form-control::placeholder {
+  color: #CBD5E1 !important;
+  opacity: 1 !important;
+}
+
+[data-theme="dark"] .filter-sidebar .form-control:focus {
+  border-color: #38BDF8 !important;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.25) !important;
+}
+
 /* Global card & dark text color fixes for dark mode */
 [data-theme="dark"] .card {
   color: var(--text-primary);

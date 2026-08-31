@@ -239,14 +239,9 @@
   <!-- Featured Products Catalog Grid -->
   <section class="py-5" style="background-color: var(--surface-alt);">
     <div class="container py-4">
-      <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4 reveal-fade-up">
-        <div>
-          <span class="section-tag">Featured Products</span>
-          <h2 class="section-heading mb-0">Top-Rated Academic & Office Supplies</h2>
-        </div>
-        <div class="mt-3 mt-md-0">
-          <a href="shop.html" class="btn-custom-outline">View Full Catalog &rarr;</a>
-        </div>
+      <div class="text-center mb-5 reveal-fade-up">
+        <span class="section-tag">Featured Products</span>
+        <h2 class="section-heading mb-0">Top-Rated Academic & Office Supplies</h2>
       </div>
 
       <div class="row g-4 justify-content-center">
@@ -394,6 +389,11 @@
           </div>
         </div>
       </div>
+
+      <!-- CTA Below Product Cards -->
+      <div class="text-center mt-5 reveal-fade-up">
+        <a href="shop.html" class="btn-custom-primary btn-lg">View Full Catalog &rarr;</a>
+      </div>
     </div>
   </section>
 
@@ -452,7 +452,7 @@
           <div class="position-relative overflow-hidden rounded-4 shadow-lg">
             <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=80&w=800&auto=format&fit=crop"
               alt="Classroom Education Partnership" class="img-fluid w-100 hover-lift"
-              style="height: 440px; object-fit: cover; border-radius: 24px;">
+              style="height: 440px; object-fit: cover; border-radius: var(--radius-xl);">
             <div class="position-absolute top-0 start-0 w-100 h-100"
               style="background: linear-gradient(180deg, rgba(0,0,0,0) 50%, rgba(15,23,42,0.4) 100%); pointer-events: none;">
             </div>
@@ -528,8 +528,10 @@
         </div>
       </div>
     </div>
-    <!-- Verified Feedback Section -->
-    <section class="py-5" style="background-color: var(--surface-alt);">
+  </section>
+
+  <!-- Verified Feedback Section -->
+  <section class="py-5" style="background-color: var(--surface-alt);">
       <div class="container py-4 text-center">
         <span class="section-tag mb-2 d-inline-block">Verified Feedback</span>
         <h2 class="section-heading mb-5">What Schools & Procurement Managers Say</h2>
@@ -695,7 +697,7 @@
           <form class="d-flex flex-column flex-sm-row justify-content-center gap-2 mx-auto" style="max-width: 500px;"
             onsubmit="event.preventDefault(); alert('Thank you for subscribing to PaperCraft rewards!');">
             <input type="email" class="form-control form-control-lg" placeholder="Enter your school or office email..."
-              required style="border-radius: 12px;">
+              required style="border-radius: var(--radius-md);">
             <button type="submit" class="btn-custom-primary btn-lg text-nowrap"><i class="fas fa-paper-plane me-1"></i>
               Subscribe</button>
           </form>
