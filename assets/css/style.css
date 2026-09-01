@@ -476,29 +476,56 @@ img {
   transform: translateY(0) scale(0.98);
 }
 
+.btn-custom-accent,
 .btn-accent {
   background-color: var(--accent);
-  color: #1E293B;
+  color: #0F172A !important;
   font-family: var(--font-heading);
-  font-weight: 700;
+  font-weight: 600;
   font-size: 0.95rem;
-  padding: 12px 24px;
+  padding: 12px 26px;
   min-height: 46px;
   border-radius: var(--radius-md);
-  border: none;
+  border: 1px solid transparent;
   transition: var(--transition);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(245, 158, 11, 0.25);
+  margin-bottom: 6px;
+  text-decoration: none;
 }
 
+.btn-custom-accent:hover,
 .btn-accent:hover {
   background-color: var(--accent-hover);
-  color: #000;
+  color: #000000 !important;
   transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(245, 158, 11, 0.35);
+  box-shadow: 0 8px 20px rgba(245, 158, 11, 0.4);
+  text-decoration: none;
 }
+
+.btn-custom-accent:active,
+.btn-accent:active {
+  transform: translateY(0) scale(0.98);
+}
+
+/* Hero Section override for secondary buttons if retained */
+.hero-buttons .btn-custom-secondary {
+  background-color: var(--accent) !important;
+  color: #0F172A !important;
+  box-shadow: 0 2px 6px rgba(245, 158, 11, 0.25) !important;
+}
+
+.hero-buttons .btn-custom-secondary:hover {
+  background-color: var(--accent-hover) !important;
+  color: #000000 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(245, 158, 11, 0.4) !important;
+}
+
 
 .btn-accent-outline {
   background-color: transparent;
@@ -537,6 +564,7 @@ img {
 .d-flex:has(> .btn),
 .d-flex:has(> .btn-custom-primary),
 .d-flex:has(> .btn-custom-secondary),
+.d-flex:has(> .btn-custom-accent),
 .d-flex:has(> .btn-custom-outline),
 .d-flex:has(> .btn-accent),
 .d-flex:has(> button) {
@@ -549,6 +577,8 @@ img {
 .btn-custom-outline+.btn-custom-primary,
 .btn-custom-primary+.btn-custom-secondary,
 .btn-custom-secondary+.btn-custom-primary,
+.btn-custom-primary+.btn-custom-accent,
+.btn-custom-accent+.btn-custom-primary,
 .btn-accent+.btn-custom-secondary,
 .btn-custom-secondary+.btn-accent,
 .btn-accent+.btn,
@@ -564,6 +594,8 @@ a.btn+button {
 [dir="rtl"] .btn-custom-outline+.btn-custom-primary,
 [dir="rtl"] .btn-custom-primary+.btn-custom-secondary,
 [dir="rtl"] .btn-custom-secondary+.btn-custom-primary,
+[dir="rtl"] .btn-custom-primary+.btn-custom-accent,
+[dir="rtl"] .btn-custom-accent+.btn-custom-primary,
 [dir="rtl"] button+button,
 [dir="rtl"] a.btn+a.btn,
 [dir="rtl"] .btn+a.btn,
@@ -1487,6 +1519,76 @@ line-height: 1.3;
   flex-direction: column;
 }
 
+/* Authentication Pages Top Utility Controls (Theme & RTL Toggles) */
+.auth-utility-controls,
+.auth-page-body .position-absolute.top-0.end-0 {
+  position: absolute !important;
+  top: 24px !important;
+  right: 28px !important;
+  left: auto !important;
+  bottom: auto !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  margin: 0 !important;
+  z-index: 50 !important;
+}
+
+.auth-utility-controls .icon-btn,
+.auth-page-body .position-absolute.top-0.end-0 .icon-btn {
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+  background-color: var(--surface);
+}
+
+.auth-utility-controls .icon-btn:hover,
+.auth-page-body .position-absolute.top-0.end-0 .icon-btn:hover {
+  background-color: var(--primary);
+  color: #FFFFFF;
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.3);
+}
+
+[dir="rtl"] .auth-utility-controls,
+[dir="rtl"] .auth-page-body .position-absolute.top-0.end-0 {
+  right: auto !important;
+  left: 28px !important;
+}
+
+@media (max-width: 767.98px) {
+  .auth-utility-controls,
+  .auth-page-body .position-absolute.top-0.end-0 {
+    top: 20px !important;
+    right: 20px !important;
+    gap: 10px !important;
+  }
+
+  [dir="rtl"] .auth-utility-controls,
+  [dir="rtl"] .auth-page-body .position-absolute.top-0.end-0 {
+    right: auto !important;
+    left: 20px !important;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .auth-utility-controls,
+  .auth-page-body .position-absolute.top-0.end-0 {
+    top: 16px !important;
+    right: 16px !important;
+    gap: 8px !important;
+  }
+
+  [dir="rtl"] .auth-utility-controls,
+  [dir="rtl"] .auth-page-body .position-absolute.top-0.end-0 {
+    right: auto !important;
+    left: 16px !important;
+  }
+
+  .auth-utility-controls .icon-btn,
+  .auth-page-body .position-absolute.top-0.end-0 .icon-btn {
+    width: 38px;
+    height: 38px;
+  }
+}
+
 .auth-bg-glow {
   position: fixed;
   width: 550px;
@@ -2291,7 +2393,9 @@ footer .border-top a:hover {
     width: 100% !important;
   }
   .hero-buttons .btn-custom-primary,
-  .hero-buttons .btn-custom-secondary {
+  .hero-buttons .btn-custom-secondary,
+  .hero-buttons .btn-custom-accent,
+  .hero-buttons .btn-accent {
     width: 100% !important;
     max-width: 320px !important;
     margin-bottom: 0 !important;

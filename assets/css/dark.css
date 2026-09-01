@@ -19,6 +19,7 @@
   --secondary: #2DD4BF;        /* Bright Teal for Dark Theme */
   --secondary-hover: #14B8A6;
   --accent: #FBBF24;           /* Warm Amber for Dark Theme */
+  --accent-hover: #F59E0B;
   --highlight: #F87171;
 
   --glass-bg: rgba(30, 41, 59, 0.75);
